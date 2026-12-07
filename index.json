@@ -40,7 +40,7 @@
      "path": "_/000223-nzha-alqar-llmdars-althanwya-24614.txt"
     },
     {
-     "title": "000354 - كتاب نظام الغريب",
+     "title": "كتاب نظام الغريب",
      "author": "برونله، بولس",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-000354",
@@ -52,7 +52,7 @@
      "path": "_/000354-ktab-nzam-alghryb-24615.txt"
     },
     {
-     "title": "006012 - كتاب سيبويه",
+     "title": "كتاب سيبويه",
      "author": "السيرافي، الحسن بن عبد الله",
      "year": "1896",
      "source": "https://archive.org/details/AAlexandrina-006012",
@@ -76,7 +76,7 @@
      "path": "_/006396-hashya-alaalm-alalama-alhbr-alfhama-mn-hw-bkl-wsf-jmy-22714.txt"
     },
     {
-     "title": "006871 - كتاب سيبويه",
+     "title": "كتاب سيبويه",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-006871",
@@ -88,7 +88,7 @@
      "path": "_/006871-ktab-sybwyh-22697.txt"
     },
     {
-     "title": "006954 - كتاب سيبويه",
+     "title": "كتاب سيبويه",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-006954",
@@ -100,7 +100,7 @@
      "path": "_/006954-ktab-sybwyh-24516.txt"
     },
     {
-     "title": "007183 - كتاب سيبويه",
+     "title": "كتاب سيبويه",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-007183",
@@ -112,7 +112,7 @@
      "path": "_/007183-ktab-sybwyh-24517.txt"
     },
     {
-     "title": "007271 - كتاب ادبيات اللغة العربية",
+     "title": "كتاب ادبيات اللغة العربية",
      "author": "عاطف، محمد",
      "year": "1906",
      "source": "https://archive.org/details/AAlexandrina-007271",
@@ -160,7 +160,7 @@
      "path": "_/008814-almtala-alnsrya-llmtaba-almsrya-fa-alaswl-alkhtya-22716.txt"
     },
     {
-     "title": "009116 - كتاب ادبيات اللغة العربية",
+     "title": "كتاب ادبيات اللغة العربية",
      "author": "عاطف، محمد",
      "year": "1906",
      "source": "https://archive.org/details/AAlexandrina-009116",
@@ -172,7 +172,7 @@
      "path": "_/009116-ktab-adbyat-allgha-alarbya-24617.txt"
     },
     {
-     "title": "009925 - كتاب سيبويه",
+     "title": "كتاب سيبويه",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-009925",
@@ -197,7 +197,7 @@
     },
     {
      "title": "02 معجم متن اللغة",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -205,11 +205,12 @@
      "bytes": 1896863,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/02-majm-mtn-allgha-36784.txt"
+     "path": "_/02-majm-mtn-allgha-36784.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "02 موسوعة علوم اللغة العربية",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -217,10 +218,11 @@
      "bytes": 1437720,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/02-mwswaa-alwm-allgha-alarbya-36796.txt"
+     "path": "_/02-mwswaa-alwm-allgha-alarbya-36796.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "025465 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-025465",
@@ -232,7 +234,7 @@
      "path": "_/025465-thdhyb-allgha-24618.txt"
     },
     {
-     "title": "025598 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-025598",
@@ -244,7 +246,7 @@
      "path": "_/025598-thdhyb-allgha-24619.txt"
     },
     {
-     "title": "025896 - الاشتقاق",
+     "title": "الاشتقاق",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-025896",
@@ -256,7 +258,7 @@
      "path": "_/025896-alashtqaq-24467.txt"
     },
     {
-     "title": "026305 - المخصص",
+     "title": "المخصص",
      "author": "ابن سيده، علي بن إسماعيل",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-026305",
@@ -268,7 +270,7 @@
      "path": "_/026305-almkhss-24620.txt"
     },
     {
-     "title": "027786 - كتاب المفصل فى النحو",
+     "title": "كتاب المفصل فى النحو",
      "author": "الزمخشري، محمود بن عمر",
      "year": "1304",
      "source": "https://archive.org/details/AAlexandrina-027786",
@@ -280,7 +282,7 @@
      "path": "_/027786-ktab-almfsl-fa-alnhw-22717.txt"
     },
     {
-     "title": "027804 - كتاب من غاب عنه المطرب",
+     "title": "كتاب من غاب عنه المطرب",
      "author": "الثعالبي، عبد الملك بن محمد",
      "year": "1309",
      "source": "https://archive.org/details/AAlexandrina-027804",
@@ -304,7 +306,7 @@
      "path": "_/027823-hdha-ktab-mjmwa-mn-mhmat-almtwn-almstamla-mn-ghalb-kh-22718.txt"
     },
     {
-     "title": "027895 - كتاب علم الادب",
+     "title": "كتاب علم الادب",
      "author": "شيخو، لويس",
      "year": "1897",
      "source": "https://archive.org/details/AAlexandrina-027895",
@@ -316,7 +318,7 @@
      "path": "_/027895-ktab-alm-aladb-24622.txt"
     },
     {
-     "title": "027907 - رسائل البلغاء",
+     "title": "رسائل البلغاء",
      "author": "كرد علي، محمد",
      "year": "1913",
      "source": "https://archive.org/details/AAlexandrina-027907",
@@ -436,7 +438,7 @@
      "path": "_/028074-ktab-alshhab-althaqb-fa-snaaa-alkatb-23155.txt"
     },
     {
-     "title": "028076 - كتاب علم الادب",
+     "title": "كتاب علم الادب",
      "author": "شيخو، لويس",
      "year": "1897",
      "source": "https://archive.org/details/AAlexandrina-028076",
@@ -496,7 +498,7 @@
      "path": "_/028143-alnhw-alwadh-fa-qwaad-allgha-alarbya-llmdars-alabtday-24522.txt"
     },
     {
-     "title": "028148 - كتاب اسرار العربية",
+     "title": "كتاب اسرار العربية",
      "author": "الأنباري، عبد الرحمن بن محمد",
      "year": "1886",
      "source": "https://archive.org/details/AAlexandrina-028148",
@@ -508,7 +510,7 @@
      "path": "_/028148-ktab-asrar-alarbya-24523.txt"
     },
     {
-     "title": "028158 - طرف عربية",
+     "title": "طرف عربية",
      "author": "عمر السويدي",
      "year": "1303",
      "source": "https://archive.org/details/AAlexandrina-028158",
@@ -556,7 +558,7 @@
      "path": "_/028225-wsyt-alnhw-a-treatise-on-the-syntax-of-the-arabic-lan-22721.txt"
     },
     {
-     "title": "028238 - [حاشية على الفوائد الضيائية",
+     "title": "[حاشية على الفوائد الضيائية",
      "author": "محرم افندى",
      "year": "1287",
      "source": "https://archive.org/details/AAlexandrina-028238",
@@ -568,7 +570,7 @@
      "path": "_/028238-hashya-ala-alfwad-aldyaya-24524.txt"
     },
     {
-     "title": "028243 - شرح الشيخ محمد عليش",
+     "title": "شرح الشيخ محمد عليش",
      "author": "الشيخ عليش، محمد بن أحمد",
      "year": "1280",
      "source": "https://archive.org/details/AAlexandrina-028243",
@@ -604,7 +606,7 @@
      "path": "_/028635-ktab-slwk-almalk-fa-tdbyr-almmalk-00007.txt"
     },
     {
-     "title": "028636 - كتاب تهذيب اصلاح المنطق",
+     "title": "كتاب تهذيب اصلاح المنطق",
      "author": "الخطيب التبريزي، يحيى بن علي",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-028636",
@@ -665,7 +667,7 @@
     },
     {
      "title": "03 معجم متن اللغة",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -673,11 +675,12 @@
      "bytes": 1864909,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/03-majm-mtn-allgha-38074.txt"
+     "path": "_/03-majm-mtn-allgha-38074.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "03 موسوعة علوم اللغة العربية",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -685,10 +688,11 @@
      "bytes": 1286800,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/03-mwswaa-alwm-allgha-alarbya-38087.txt"
+     "path": "_/03-mwswaa-alwm-allgha-alarbya-38087.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "033472 - مطول على التلخيص",
+     "title": "مطول على التلخيص",
      "author": "التفتازاني، مسعود بن عمر",
      "year": "1310",
      "source": "https://archive.org/details/AAlexandrina-033472",
@@ -700,8 +704,8 @@
      "path": "_/033472-mtwl-ala-altlkhys-23156.txt"
     },
     {
-     "title": "0348 001 002 004",
-     "author": null,
+     "title": "المناهج الدراسية , التقييم التربوي . تحليل المحتوى «",
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -709,11 +713,12 @@
      "bytes": 95040,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/0348-001-002-004-38092.txt"
+     "path": "_/0348-001-002-004-38092.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "04 موسوعة علوم اللغة العربية",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -721,10 +726,11 @@
      "bytes": 1680491,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/04-mwswaa-alwm-allgha-alarbya-39390.txt"
+     "path": "_/04-mwswaa-alwm-allgha-alarbya-39390.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "044335 - المفصل فى النحو",
+     "title": "المفصل فى النحو",
      "author": "الزمخشري، محمود بن عمر",
      "year": "1859",
      "source": "https://archive.org/details/AAlexandrina-044335",
@@ -736,7 +742,7 @@
      "path": "_/044335-almfsl-fa-alnhw-24526.txt"
     },
     {
-     "title": "044345 - ذيل اقرب الموارد",
+     "title": "ذيل اقرب الموارد",
      "author": "الشرتونى، سعيد الخورى",
      "year": "1403",
      "source": "https://archive.org/details/AAlexandrina-044345",
@@ -809,7 +815,7 @@
     },
     {
      "title": "05 موسوعة علوم اللغة العربية",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -817,7 +823,8 @@
      "bytes": 1788008,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/05-mwswaa-alwm-allgha-alarbya-40695.txt"
+     "path": "_/05-mwswaa-alwm-allgha-alarbya-40695.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "050189_كتاب_التمرنة_فى_الاصول_النحوية_وهو_مختصر_فى_اهم_ابوا_ماخذها",
@@ -832,7 +839,7 @@
      "path": "_/050189-ktab-altmrna-fa-alaswl-alnhwya-whw-mkhtsr-fa-ahm-abwa-22729.txt"
     },
     {
-     "title": "051146 - [الاشباه والنظائر فى النحو",
+     "title": "[الاشباه والنظائر فى النحو",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1317",
      "source": "https://archive.org/details/AAlexandrina-051146",
@@ -880,7 +887,7 @@
      "path": "_/052210-aljz-alawl-althana-mn-alhashya-almwswma-bzwahr-alkwak-24530.txt"
     },
     {
-     "title": "053498 - كتاب نهج البلاغة",
+     "title": "كتاب نهج البلاغة",
      "author": "على بن ابى طالب، ابو الحسن على بن ابى طالب بن عبد المطلب الهاشمى",
      "year": "1885",
      "source": "https://archive.org/details/AAlexandrina-053498",
@@ -892,7 +899,7 @@
      "path": "_/053498-ktab-nhj-alblagha-23158.txt"
     },
     {
-     "title": "053612 - دستور المبتدى وتكملة وتبصرة",
+     "title": "دستور المبتدى وتكملة وتبصرة",
      "author": "حاجى، محمد فخر الدين بن جناب",
      "year": "1326",
      "source": "https://archive.org/details/AAlexandrina-053612",
@@ -928,7 +935,7 @@
      "path": "_/054741-alsfr-alawl-alsaba-ashr-mn-ktab-almkhss-22733.txt"
     },
     {
-     "title": "054743 - اسرار البلاغة فى علم البيان",
+     "title": "اسرار البلاغة فى علم البيان",
      "author": "رضا، محمد رشيد",
      "year": "1320",
      "source": "https://archive.org/details/AAlexandrina-054743",
@@ -1000,7 +1007,7 @@
      "path": "_/055947-hashya-mhmd-alkhdra-ala-shrh-abn-aqyl-ala-alfya-abn-m-22736.txt"
     },
     {
-     "title": "056348 - ثلاث كتب فى الاضداد",
+     "title": "ثلاث كتب فى الاضداد",
      "author": "الأصمعي، عبد الملك بن قريب",
      "year": "1912",
      "source": "https://archive.org/details/AAlexandrina-056348",
@@ -1024,7 +1031,7 @@
      "path": "_/056385-ktab-altraz-almtdmn-lasrar-alblagha-walwm-hqaq-alaaja-23198.txt"
     },
     {
-     "title": "057248 - دراية الادب فى لسان العرب",
+     "title": "دراية الادب فى لسان العرب",
      "author": "حصه، بهلا",
      "year": "1901",
      "source": "https://archive.org/details/AAlexandrina-057248",
@@ -1072,7 +1079,7 @@
      "path": "_/057739-tarykh-alkhlfa-wbhamshh-hl-allghat-00009.txt"
     },
     {
-     "title": "058168 - مجمع الامثال",
+     "title": "مجمع الامثال",
      "author": "العسكري، الحسن بن عبد الله",
      "year": "1310",
      "source": "https://archive.org/details/AAlexandrina-058168",
@@ -1084,7 +1091,7 @@
      "path": "_/058168-mjma-alamthal-00010.txt"
     },
     {
-     "title": "058465 - [شرح الكافية",
+     "title": "[شرح الكافية",
      "author": "الرضي الأستراباذي، محمد بن الحسن",
      "year": "1310",
      "source": "https://archive.org/details/AAlexandrina-058465",
@@ -1109,7 +1116,7 @@
     },
     {
      "title": "06 موسوعة علوم اللغة العربية",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -1117,10 +1124,11 @@
      "bytes": 1982810,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/06-mwswaa-alwm-allgha-alarbya-40696.txt"
+     "path": "_/06-mwswaa-alwm-allgha-alarbya-40696.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "060050 - حرقاة العربية",
+     "title": "حرقاة العربية",
      "author": "خال، عبد الهادى",
      "year": "1924",
      "source": "https://archive.org/details/AAlexandrina-060050",
@@ -1132,7 +1140,7 @@
      "path": "_/060050-hrqaa-alarbya-22741.txt"
     },
     {
-     "title": "060098 - حاشية نسمات الاسحار",
+     "title": "حاشية نسمات الاسحار",
      "author": "ابن عابدين، محمد أمين بن عمر",
      "year": "1300",
      "source": "https://archive.org/details/AAlexandrina-060098",
@@ -1156,7 +1164,7 @@
      "path": "_/060393-tlkhys-alasas-shrh-almkhtsr-almwswm-balbna-walasas-24532.txt"
     },
     {
-     "title": "060407 - سراج الملوك",
+     "title": "سراج الملوك",
      "author": "الطرطوشي، محمد بن الوليد",
      "year": "1289",
      "source": "https://archive.org/details/AAlexandrina-060407",
@@ -1168,7 +1176,7 @@
      "path": "_/060407-sraj-almlwk-00011.txt"
     },
     {
-     "title": "061214 - [كتاب فى النحو]",
+     "title": "[كتاب فى النحو]",
      "author": "خانه مولوى عبد الرحيم",
      "year": "1800",
      "source": "https://archive.org/details/AAlexandrina-061214",
@@ -1192,7 +1200,7 @@
      "path": "_/061403-alnskha-alwafya-almsma-kafya-22743.txt"
     },
     {
-     "title": "062292 - الاقصى القريب فى علم البيان",
+     "title": "الاقصى القريب فى علم البيان",
      "author": "التنوخي، محمد بن محمد",
      "year": "1327",
      "source": "https://archive.org/details/AAlexandrina-062292",
@@ -1300,7 +1308,7 @@
      "path": "_/065579-ktab-mjmwa-mn-mhmat-almtwn-almstamla-mn-ghalb-khwas-a-22747.txt"
     },
     {
-     "title": "067481 - الكنايات العامية",
+     "title": "الكنايات العامية",
      "author": "تيمور، أحمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-067481",
@@ -1312,7 +1320,7 @@
      "path": "_/067481-alknayat-alaamya-23201.txt"
     },
     {
-     "title": "067533 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-067533",
@@ -1324,7 +1332,7 @@
      "path": "_/067533-thdhyb-allgha-24634.txt"
     },
     {
-     "title": "067687 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-067687",
@@ -1336,7 +1344,7 @@
      "path": "_/067687-thdhyb-allgha-24635.txt"
     },
     {
-     "title": "067688 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-067688",
@@ -1348,7 +1356,7 @@
      "path": "_/067688-thdhyb-allgha-24636.txt"
     },
     {
-     "title": "067698 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-067698",
@@ -1360,7 +1368,7 @@
      "path": "_/067698-thdhyb-allgha-24637.txt"
     },
     {
-     "title": "067700 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-067700",
@@ -1372,7 +1380,7 @@
      "path": "_/067700-thdhyb-allgha-24638.txt"
     },
     {
-     "title": "067736 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-067736",
@@ -1408,7 +1416,7 @@
      "path": "_/067913-alktab-almsma-ltaf-akhbar-alawl-fymn-tsrf-fa-msr-mn-a-00012.txt"
     },
     {
-     "title": "068254 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-068254",
@@ -1420,7 +1428,7 @@
      "path": "_/068254-thdhyb-allgha-24640.txt"
     },
     {
-     "title": "068286 - كتاب التعريفات",
+     "title": "كتاب التعريفات",
      "author": "الجرجاني، علي بن محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-068286",
@@ -1444,7 +1452,7 @@
      "path": "_/068355-knz-alhfaz-fa-ktab-thdhyb-alalfaz-24642.txt"
     },
     {
-     "title": "068626 - لسان العرب",
+     "title": "لسان العرب",
      "author": "ابن منظور، محمد بن مكرم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-068626",
@@ -1456,7 +1464,7 @@
      "path": "_/068626-lsan-alarb-24449.txt"
     },
     {
-     "title": "068633 - لسان العرب",
+     "title": "لسان العرب",
      "author": "ابن منظور، محمد بن مكرم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-068633",
@@ -1468,7 +1476,7 @@
      "path": "_/068633-lsan-alarb-24492.txt"
     },
     {
-     "title": "068634 - لسان العرب",
+     "title": "لسان العرب",
      "author": "ابن منظور، محمد بن مكرم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-068634",
@@ -1480,7 +1488,7 @@
      "path": "_/068634-lsan-alarb-24450.txt"
     },
     {
-     "title": "068635 - لسان العرب",
+     "title": "لسان العرب",
      "author": "ابن منظور، محمد بن مكرم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-068635",
@@ -1492,7 +1500,7 @@
      "path": "_/068635-lsan-alarb-24493.txt"
     },
     {
-     "title": "068643 - لسان العرب",
+     "title": "لسان العرب",
      "author": "ابن منظور، محمد بن مكرم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-068643",
@@ -1504,7 +1512,7 @@
      "path": "_/068643-lsan-alarb-24451.txt"
     },
     {
-     "title": "068812 - زنجانى مع حلان",
+     "title": "زنجانى مع حلان",
      "author": "الزنجاني، عبد الوهاب بن إبراهيم",
      "year": "1301",
      "source": "https://archive.org/details/AAlexandrina-068812",
@@ -1516,7 +1524,7 @@
      "path": "_/068812-znjana-ma-hlan-22749.txt"
     },
     {
-     "title": "068889 - اساس البلاغة",
+     "title": "اساس البلاغة",
      "author": "الزمخشري، محمود بن عمر",
      "year": "1922",
      "source": "https://archive.org/details/AAlexandrina-068889",
@@ -1528,7 +1536,7 @@
      "path": "_/068889-asas-alblagha-24643.txt"
     },
     {
-     "title": "068917 - اساس البلاغة",
+     "title": "اساس البلاغة",
      "author": "الزمخشري، محمود بن عمر",
      "year": "1922",
      "source": "https://archive.org/details/AAlexandrina-068917",
@@ -1540,7 +1548,7 @@
      "path": "_/068917-asas-alblagha-24644.txt"
     },
     {
-     "title": "069041 - كتاب جمهرة اللغة",
+     "title": "كتاب جمهرة اللغة",
      "author": "ابن دريد، محمد بن الحسن",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-069041",
@@ -1552,7 +1560,7 @@
      "path": "_/069041-ktab-jmhra-allgha-24645.txt"
     },
     {
-     "title": "069077 - لسان العرب",
+     "title": "لسان العرب",
      "author": "ابن منظور، محمد بن مكرم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-069077",
@@ -1564,7 +1572,7 @@
      "path": "_/069077-lsan-alarb-24452.txt"
     },
     {
-     "title": "069155 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-069155",
@@ -1576,7 +1584,7 @@
      "path": "_/069155-thdhyb-allgha-24646.txt"
     },
     {
-     "title": "069178 - تهذيب اللغة",
+     "title": "تهذيب اللغة",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-069178",
@@ -1588,7 +1596,7 @@
      "path": "_/069178-thdhyb-allgha-24647.txt"
     },
     {
-     "title": "069220 - الجلد الاول من المحرم",
+     "title": "الجلد الاول من المحرم",
      "author": "محرم",
      "year": "1898",
      "source": "https://archive.org/details/AAlexandrina-069220",
@@ -1600,7 +1608,7 @@
      "path": "_/069220-aljld-alawl-mn-almhrm-22750.txt"
     },
     {
-     "title": "069571 - مجمع الامثال",
+     "title": "مجمع الامثال",
      "author": "العسكري، الحسن بن عبد الله",
      "year": "1310",
      "source": "https://archive.org/details/AAlexandrina-069571",
@@ -1636,7 +1644,7 @@
      "path": "_/069992-alsfr-alawl-alsaba-ashr-mn-ktab-almkhss-24534.txt"
     },
     {
-     "title": "070495 - الاقتضاب فى شرح ادب الكتاب",
+     "title": "الاقتضاب فى شرح ادب الكتاب",
      "author": "البطليوسي، عبد الله بن محمد",
      "year": "1901",
      "source": "https://archive.org/details/AAlexandrina-070495",
@@ -1672,7 +1680,7 @@
      "path": "_/071219-u200fktab-fsl-alkhtab-fy-aswl-lgha-alaarab-24535.txt"
     },
     {
-     "title": "072586 - هذا كتاب جمهرة الامثال",
+     "title": "هذا كتاب جمهرة الامثال",
      "author": "العسكري، الحسن بن عبد الله",
      "year": "1306",
      "source": "https://archive.org/details/AAlexandrina-072586",
@@ -1684,7 +1692,7 @@
      "path": "_/072586-hdha-ktab-jmhra-alamthal-00014.txt"
     },
     {
-     "title": "072726 - جدول الافعال العربية",
+     "title": "جدول الافعال العربية",
      "author": "مطبعة الاباء المرسلين اليسوعيين",
      "year": "1882",
      "source": "https://archive.org/details/AAlexandrina-072726",
@@ -1720,7 +1728,7 @@
      "path": "_/073148-ktab-dra-alghwas-fa-awham-alkhwas-23160.txt"
     },
     {
-     "title": "073924 - كتاب من غاب عنه المطرب",
+     "title": "كتاب من غاب عنه المطرب",
      "author": "الثعالبي، عبد الملك بن محمد",
      "year": "1309",
      "source": "https://archive.org/details/AAlexandrina-073924",
@@ -1768,7 +1776,7 @@
      "path": "_/074569-alflsfa-allghwya-walalfaz-alarbya-ttdmn-aladla-allghw-24650.txt"
     },
     {
-     "title": "074635 - كتاب مفتاح العلوم",
+     "title": "كتاب مفتاح العلوم",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1318",
      "source": "https://archive.org/details/AAlexandrina-074635",
@@ -1792,7 +1800,7 @@
      "path": "_/075087-mtn-alajrwmya-fa-alm-alarbya-22754.txt"
     },
     {
-     "title": "075441 - الكشكول",
+     "title": "الكشكول",
      "author": "بهاء الدين العاملي، محمد بن حسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-075441",
@@ -1804,7 +1812,7 @@
      "path": "_/075441-alkshkwl-23161.txt"
     },
     {
-     "title": "076135 - الكشكول",
+     "title": "الكشكول",
      "author": "بهاء الدين العاملي، محمد بن حسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-076135",
@@ -1816,7 +1824,7 @@
      "path": "_/076135-alkshkwl-23162.txt"
     },
     {
-     "title": "076438 - شرح المعالم",
+     "title": "شرح المعالم",
      "author": "الشيخ عليش، محمد بن أحمد",
      "year": "1281",
      "source": "https://archive.org/details/AAlexandrina-076438",
@@ -1840,7 +1848,7 @@
      "path": "_/076466-alnqd-almnhja-and-alarb-wmnhj-albhth-fa-aladb-wallgha-23188.txt"
     },
     {
-     "title": "080218 - كتاب المفصل فى النحو",
+     "title": "كتاب المفصل فى النحو",
      "author": "الزمخشري، محمود بن عمر",
      "year": "1304",
      "source": "https://archive.org/details/AAlexandrina-080218",
@@ -1852,7 +1860,7 @@
      "path": "_/080218-ktab-almfsl-fa-alnhw-22756.txt"
     },
     {
-     "title": "083247 - عربى كى دوسرى كتاب المعربات",
+     "title": "عربى كى دوسرى كتاب المعربات",
      "author": "طباطبائى، هيجمدان على حيدر",
      "year": "1315",
      "source": "https://archive.org/details/AAlexandrina-083247",
@@ -1864,7 +1872,7 @@
      "path": "_/083247-arba-ka-dwsra-ktab-almarbat-24536.txt"
     },
     {
-     "title": "083248 - عربى كى بهلى كتاب المبنيات",
+     "title": "عربى كى بهلى كتاب المبنيات",
      "author": "طباطبائى، هيجمدان على حيدر",
      "year": "1315",
      "source": "https://archive.org/details/AAlexandrina-083248",
@@ -1876,7 +1884,7 @@
      "path": "_/083248-arba-ka-bhla-ktab-almbnyat-22757.txt"
     },
     {
-     "title": "084267 - عربى بول جال",
+     "title": "عربى بول جال",
      "author": "عبد الرحمن امرتسرى، حافظ",
      "year": "1910",
      "source": "https://archive.org/details/AAlexandrina-084267",
@@ -1936,7 +1944,7 @@
      "path": "_/086202-altbr-almsbwk-fa-nsyha-almlwk-00016.txt"
     },
     {
-     "title": "086229 - الشرح، المسمى، بضوء المصباح",
+     "title": "الشرح، المسمى، بضوء المصباح",
      "author": "الأسفراييني، محمد بن محمد",
      "year": "1262",
      "source": "https://archive.org/details/AAlexandrina-086229",
@@ -1948,7 +1956,7 @@
      "path": "_/086229-alshrh-almsma-bdw-almsbah-22760.txt"
     },
     {
-     "title": "086428 - لب الاعراب",
+     "title": "لب الاعراب",
      "author": "مطبع اللكنؤ",
      "year": "1288",
      "source": "https://archive.org/details/AAlexandrina-086428",
@@ -1960,7 +1968,7 @@
      "path": "_/086428-lb-alaarab-22761.txt"
     },
     {
-     "title": "086936 - شرح النظام",
+     "title": "شرح النظام",
      "author": "النيسابوري، الحسن بن محمد",
      "year": "1303",
      "source": "https://archive.org/details/AAlexandrina-086936",
@@ -2032,7 +2040,7 @@
      "path": "_/087481-allgha-alarbya-manaha-wmbnaha-24651.txt"
     },
     {
-     "title": "087913 - [حاشية على الفوائد الضيائية",
+     "title": "[حاشية على الفوائد الضيائية",
      "author": "محرم",
      "year": "1287",
      "source": "https://archive.org/details/AAlexandrina-087913",
@@ -2056,7 +2064,7 @@
      "path": "_/089428-alfwad-aldyaya-ala-almqdma-alhajbya-22764.txt"
     },
     {
-     "title": "089574 - مسالك البهية",
+     "title": "مسالك البهية",
      "author": "ابن عبد الكريم، عبد الرحيم",
      "year": "1800",
      "source": "https://archive.org/details/AAlexandrina-089574",
@@ -2068,7 +2076,7 @@
      "path": "_/089574-msalk-albhya-22765.txt"
     },
     {
-     "title": "090701 - كتاب اسرار العربية",
+     "title": "كتاب اسرار العربية",
      "author": "الأنباري، عبد الرحمن بن محمد",
      "year": "1886",
      "source": "https://archive.org/details/AAlexandrina-090701",
@@ -2092,7 +2100,7 @@
      "path": "_/090826-abwab-mkhtara-mn-ktab-aba-ywsf-yaqwb-bn-ashaq-alasbha-24652.txt"
     },
     {
-     "title": "090902 - مقدمة لدراسة بلاغة العرب",
+     "title": "مقدمة لدراسة بلاغة العرب",
      "author": "ضيف، أحمد",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-090902",
@@ -2116,7 +2124,7 @@
      "path": "_/092329-shrh-altbyan-ala-dywan-aba-altyb-ahmd-bn-alhsyn-almtn-22766.txt"
     },
     {
-     "title": "092498 - هداية النحو",
+     "title": "هداية النحو",
      "author": "مطبع نامى",
      "year": "1300",
      "source": "https://archive.org/details/AAlexandrina-092498",
@@ -2128,7 +2136,7 @@
      "path": "_/092498-hdaya-alnhw-22767.txt"
     },
     {
-     "title": "093170 - شرح مائة عامل",
+     "title": "شرح مائة عامل",
      "author": "جرجانى، عبد القاهر بن عبد الرحمن",
      "year": "1887",
      "source": "https://archive.org/details/AAlexandrina-093170",
@@ -2140,7 +2148,7 @@
      "path": "_/093170-shrh-maa-aaml-22768.txt"
     },
     {
-     "title": "093413 - دروس الصرف والنحو",
+     "title": "دروس الصرف والنحو",
      "author": "الخياط، محيى الدين",
      "year": "1910",
      "source": "https://archive.org/details/AAlexandrina-093413",
@@ -2152,7 +2160,7 @@
      "path": "_/093413-drws-alsrf-walnhw-24540.txt"
     },
     {
-     "title": "093746 - الجاسوس على القاموس",
+     "title": "الجاسوس على القاموس",
      "author": "الشدياق، أحمد فارس بن يوسف",
      "year": "1299",
      "source": "https://archive.org/details/AAlexandrina-093746",
@@ -2164,7 +2172,7 @@
      "path": "_/093746-aljasws-ala-alqamws-24494.txt"
     },
     {
-     "title": "093939 - نهج البلاغة",
+     "title": "نهج البلاغة",
      "author": "عبده، محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-093939",
@@ -2212,7 +2220,7 @@
      "path": "_/094800-alsfr-alawl-alsaba-ashr-mn-ktab-almkhss-22770.txt"
     },
     {
-     "title": "095052 - اصول الكلمات العامية",
+     "title": "اصول الكلمات العامية",
      "author": "توفيق، حسن",
      "year": "1317",
      "source": "https://archive.org/details/AAlexandrina-095052",
@@ -2236,7 +2244,7 @@
      "path": "_/096487-ktab-alshhab-althaqb-fa-snaaa-alkatb-23166.txt"
     },
     {
-     "title": "097003 - نزهة الطرف فى مختصر الصرف",
+     "title": "نزهة الطرف فى مختصر الصرف",
      "author": "شيخو، لويس",
      "year": "1898",
      "source": "https://archive.org/details/AAlexandrina-097003",
@@ -2260,7 +2268,7 @@
      "path": "_/097403-tarykh-adab-allgha-alarbya-yshtml-ala-tarykh-allgha-a-24655.txt"
     },
     {
-     "title": "097623 - تصحيح لسان العرب",
+     "title": "تصحيح لسان العرب",
      "author": "تيمور، احمد",
      "year": "1334",
      "source": "https://archive.org/details/AAlexandrina-097623",
@@ -2272,7 +2280,7 @@
      "path": "_/097623-tshyh-lsan-alarb-24454.txt"
     },
     {
-     "title": "098694 - كتاب الدروس النحوية",
+     "title": "كتاب الدروس النحوية",
      "author": "ناصف، حفنى",
      "year": "1911",
      "source": "https://archive.org/details/AAlexandrina-098694",
@@ -2296,7 +2304,7 @@
      "path": "_/099521-almzhr-fa-alwm-allgha-wanwaaha-24543.txt"
     },
     {
-     "title": "099525 - حل المعقود من نظم المقصود",
+     "title": "حل المعقود من نظم المقصود",
      "author": "الشيخ عليش، محمد بن أحمد",
      "year": "1299",
      "source": "https://archive.org/details/AAlexandrina-099525",
@@ -2308,7 +2316,7 @@
      "path": "_/099525-hl-almaqwd-mn-nzm-almqswd-22771.txt"
     },
     {
-     "title": "099814 - شرح ملا جامى",
+     "title": "شرح ملا جامى",
      "author": "الجامي، عبد الرحمن بن أحمد",
      "year": "1293",
      "source": "https://archive.org/details/AAlexandrina-099814",
@@ -2332,7 +2340,7 @@
      "path": "_/100591-hdha-ktab-tshyl-alfwad-wtkmyl-almqasd-fa-alnhw-22773.txt"
     },
     {
-     "title": "102181 - شرح مفصل الزمخشرى",
+     "title": "شرح مفصل الزمخشرى",
      "author": "ابن يعيش، يعيش بن علي",
      "year": "1877",
      "source": "https://archive.org/details/AAlexandrina-102181",
@@ -2368,7 +2376,7 @@
      "path": "_/103009-hdha-mjyb-alnda-ala-shrh-qtr-alnda-22774.txt"
     },
     {
-     "title": "104498 - الامالى الشجرية",
+     "title": "الامالى الشجرية",
      "author": "ابن الشجري، هبة الله بن علي",
      "year": "1349",
      "source": "https://archive.org/details/AAlexandrina-104498",
@@ -2380,7 +2388,7 @@
      "path": "_/104498-alamala-alshjrya-24545.txt"
     },
     {
-     "title": "104524 - ملحة الاعراب",
+     "title": "ملحة الاعراب",
      "author": "الحريري، عبد الله بن قاسم",
      "year": "1312",
      "source": "https://archive.org/details/AAlexandrina-104524",
@@ -2404,7 +2412,7 @@
      "path": "_/104921-snaaa-alansha-llsfyn-awl-walthana-altkmylyyn-24656.txt"
     },
     {
-     "title": "105139 - الشرع واللغة",
+     "title": "الشرع واللغة",
      "author": "شاكر، أحمد محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-105139",
@@ -2416,7 +2424,7 @@
      "path": "_/105139-alshra-wallgha-24657.txt"
     },
     {
-     "title": "105226 - شذا العرف فى فن الصرف",
+     "title": "شذا العرف فى فن الصرف",
      "author": "الحملاوى، احمد",
      "year": "1911",
      "source": "https://archive.org/details/AAlexandrina-105226",
@@ -2488,7 +2496,7 @@
      "path": "_/109348-asrar-alnda-fa-lgha-alqran-alkrym-24547.txt"
     },
     {
-     "title": "109614 - نسخة هدايت النحو",
+     "title": "نسخة هدايت النحو",
      "author": "مطبع مسيحاتى",
      "year": "1800",
      "source": "https://archive.org/details/AAlexandrina-109614",
@@ -2536,7 +2544,7 @@
      "path": "_/111897-alnhw-alwadh-fa-qwaad-allgha-alarbya-llmdars-alabtday-24548.txt"
     },
     {
-     "title": "112272 - اللهجات العربية",
+     "title": "اللهجات العربية",
      "author": "أنيس، إبراهيم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-112272",
@@ -2584,7 +2592,7 @@
      "path": "_/115134-hdhh-althfa-alnzamya-fa-alfrwq-alastlahya-24660.txt"
     },
     {
-     "title": "115137 - عين الافادة فى كشف الاضافة",
+     "title": "عين الافادة فى كشف الاضافة",
      "author": "الواسطي، محمد عبد الله بن أحمد",
      "year": "1883",
      "source": "https://archive.org/details/AAlexandrina-115137",
@@ -2596,7 +2604,7 @@
      "path": "_/115137-ayn-alafada-fa-kshf-aladafa-22784.txt"
     },
     {
-     "title": "115140 - سراج الملوك",
+     "title": "سراج الملوك",
      "author": "الطرطوشي، محمد بن الوليد",
      "year": "1289",
      "source": "https://archive.org/details/AAlexandrina-115140",
@@ -2608,7 +2616,7 @@
      "path": "_/115140-sraj-almlwk-00017.txt"
     },
     {
-     "title": "115690 - الكواكب الدرية",
+     "title": "الكواكب الدرية",
      "author": "الحطاب، محمد بن محمد",
      "year": "1351",
      "source": "https://archive.org/details/AAlexandrina-115690",
@@ -2620,7 +2628,7 @@
      "path": "_/115690-alkwakb-aldrya-24549.txt"
     },
     {
-     "title": "116038 - المجموعة",
+     "title": "المجموعة",
      "author": "المرادآبادي، محمد سعد الله",
      "year": "1290",
      "source": "https://archive.org/details/AAlexandrina-116038",
@@ -2680,7 +2688,7 @@
      "path": "_/117443-ktab-altlwyh-fa-shrh-alfsyh-fsyh-thalb-almshhwr-fa-al-22788.txt"
     },
     {
-     "title": "117862 - ميزان الصرف",
+     "title": "ميزان الصرف",
      "author": "بكار خانة",
      "year": "1268",
      "source": "https://archive.org/details/AAlexandrina-117862",
@@ -2692,7 +2700,7 @@
      "path": "_/117862-myzan-alsrf-22789.txt"
     },
     {
-     "title": "117883 - صفوة المنشأت",
+     "title": "صفوة المنشأت",
      "author": "صفوت، احمد زكى",
      "year": "1923",
      "source": "https://archive.org/details/AAlexandrina-117883",
@@ -2716,7 +2724,7 @@
      "path": "_/117912-shrh-mkhtsr-jda-ala-mtn-alajrwmya-22790.txt"
     },
     {
-     "title": "118005 - هذا كتاب جامع الشواهد",
+     "title": "هذا كتاب جامع الشواهد",
      "author": "الشريف، محمد باقر",
      "year": "1298",
      "source": "https://archive.org/details/AAlexandrina-118005",
@@ -2728,7 +2736,7 @@
      "path": "_/118005-hdha-ktab-jama-alshwahd-22791.txt"
     },
     {
-     "title": "118677 - [جامع المقدمات - صرف ونحو",
+     "title": "[جامع المقدمات - صرف ونحو",
      "author": "جعفر، محمد",
      "year": "1869",
      "source": "https://archive.org/details/AAlexandrina-118677",
@@ -2788,7 +2796,7 @@
      "path": "_/120552-aljz-alawl-althalth-mn-ktab-alafaal-22793.txt"
     },
     {
-     "title": "120711 - كتاب التقريب لاصول التعريب",
+     "title": "كتاب التقريب لاصول التعريب",
      "author": "الجزائري، طاهر بن صالح",
      "year": "1919",
      "source": "https://archive.org/details/AAlexandrina-120711",
@@ -2836,7 +2844,7 @@
      "path": "_/120888-ktab-akhbar-alawl-fymn-tsrf-fa-msr-mn-arbab-aldwl-00018.txt"
     },
     {
-     "title": "121271 - كتاب مفتاح العلوم",
+     "title": "كتاب مفتاح العلوم",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1318",
      "source": "https://archive.org/details/AAlexandrina-121271",
@@ -2872,7 +2880,7 @@
      "path": "_/121370-altqryr-almaqwl-fa-byan-alhasl-walmhswl-22797.txt"
     },
     {
-     "title": "121678 - ضريرى",
+     "title": "ضريرى",
      "author": "القهندزى، على بن محمد",
      "year": "1291",
      "source": "https://archive.org/details/AAlexandrina-121678",
@@ -2884,7 +2892,7 @@
      "path": "_/121678-dryra-22798.txt"
     },
     {
-     "title": "121683 - الاشباه والنظائر فى النحو",
+     "title": "الاشباه والنظائر فى النحو",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1316",
      "source": "https://archive.org/details/AAlexandrina-121683",
@@ -2920,7 +2928,7 @@
      "path": "_/121759-ktab-kfaya-almthfz-fa-allgha-labn-alajdaba-24664.txt"
     },
     {
-     "title": "121797 - كتاب فقه اللغة",
+     "title": "كتاب فقه اللغة",
      "author": "الثعالبي، عبد الملك بن محمد",
      "year": "1885",
      "source": "https://archive.org/details/AAlexandrina-121797",
@@ -2968,7 +2976,7 @@
      "path": "_/124933-alhashytyn-ala-shrh-alkafya-lmla-jama-aana-hashya-ml-22799.txt"
     },
     {
-     "title": "125454 - كافية",
+     "title": "كافية",
      "author": "ابن الحاجب، عثمان بن عمر",
      "year": "1301",
      "source": "https://archive.org/details/AAlexandrina-125454",
@@ -3016,7 +3024,7 @@
      "path": "_/127696-abwab-mkhtara-mn-ktab-aba-ywsf-yaqwb-bn-ashaq-alasbha-24666.txt"
     },
     {
-     "title": "127707 - البلغة فى اصول اللغة",
+     "title": "البلغة فى اصول اللغة",
      "author": "صديق حسن خان، محمد بن علي",
      "year": "1296",
      "source": "https://archive.org/details/AAlexandrina-127707",
@@ -3064,7 +3072,7 @@
      "path": "_/128210-alsfr-alawl-alsaba-ashr-mn-ktab-almkhss-22803.txt"
     },
     {
-     "title": "128218 - كتاب الاعلام بمثلث الكلام",
+     "title": "كتاب الاعلام بمثلث الكلام",
      "author": "الشنقيطي، أحمد بن الأمين",
      "year": "1329",
      "source": "https://archive.org/details/AAlexandrina-128218",
@@ -3076,7 +3084,7 @@
      "path": "_/128218-ktab-alaalam-bmthlth-alklam-24462.txt"
     },
     {
-     "title": "128219 - ارشاد للقاضى شهاب",
+     "title": "ارشاد للقاضى شهاب",
      "author": "الدولتابادي، أحمد بن عمر",
      "year": "1309",
      "source": "https://archive.org/details/AAlexandrina-128219",
@@ -3112,7 +3120,7 @@
      "path": "_/128361-hdha-ktab-altsryh-fa-alnhw-waltsryf-22805.txt"
     },
     {
-     "title": "128362 - زنجانى",
+     "title": "زنجانى",
      "author": "الزنجاني، عبد الوهاب بن إبراهيم",
      "year": "1292",
      "source": "https://archive.org/details/AAlexandrina-128362",
@@ -3136,7 +3144,7 @@
      "path": "_/130023-ktab-mntha-aladyb-fa-khlasa-mghna-allbyb-ma-alshrh-wa-22807.txt"
     },
     {
-     "title": "130149 - الاشباه والنظائر فى النحو",
+     "title": "الاشباه والنظائر فى النحو",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1361",
      "source": "https://archive.org/details/AAlexandrina-130149",
@@ -3160,7 +3168,7 @@
      "path": "_/130858-ktab-mkhtsr-thdhyb-alalfaz-whw-mtn-ktab-alalfaz-24667.txt"
     },
     {
-     "title": "131230 - الشرح، المسمى، بضوء المصباح",
+     "title": "الشرح، المسمى، بضوء المصباح",
      "author": "الأسفراييني، محمد بن محمد",
      "year": "1262",
      "source": "https://archive.org/details/AAlexandrina-131230",
@@ -3184,7 +3192,7 @@
      "path": "_/131398-aljz-alawl-althalth-mn-ktab-alafaal-22809.txt"
     },
     {
-     "title": "132074 - كتاب مفتاح العلوم",
+     "title": "كتاب مفتاح العلوم",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1899",
      "source": "https://archive.org/details/AAlexandrina-132074",
@@ -3196,7 +3204,7 @@
      "path": "_/132074-ktab-mftah-alalwm-24555.txt"
     },
     {
-     "title": "132270 - تسهيل الكافية",
+     "title": "تسهيل الكافية",
      "author": "الخير أبادي، محمد عبد الحق بن محمد",
      "year": "1874",
      "source": "https://archive.org/details/AAlexandrina-132270",
@@ -3220,7 +3228,7 @@
      "path": "_/132869-shrh-mtn-alalfya-almlqb-balazhar-alzynya-22811.txt"
     },
     {
-     "title": "134230 - كتاب المفصل فى علم العربية",
+     "title": "كتاب المفصل فى علم العربية",
      "author": "الزمخشري، محمود بن عمر",
      "year": "1323",
      "source": "https://archive.org/details/AAlexandrina-134230",
@@ -3268,7 +3276,7 @@
      "path": "_/135611-alqwaad-alasasya-llgha-alarbya-24557.txt"
     },
     {
-     "title": "135613 - شرح ادب الكاتب",
+     "title": "شرح ادب الكاتب",
      "author": "الرافعى، مصطفى صادق",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-135613",
@@ -3304,7 +3312,7 @@
      "path": "_/137248-ashbw-ktab-mnafa-nsab-amam-znjana-hdr-tlrynk-alm-s-ra-22814.txt"
     },
     {
-     "title": "137780 - صرف بهائى",
+     "title": "صرف بهائى",
      "author": "بهاء الدين العاملي، محمد بن حسين",
      "year": "1800",
      "source": "https://archive.org/details/AAlexandrina-137780",
@@ -3352,7 +3360,7 @@
      "path": "_/138163-shrh-alalama-alshykh-hsn-alkfrawa-ala-mtn-alajrwm-lha-22816.txt"
     },
     {
-     "title": "138194 - الاشباه والنظائر فى النحو",
+     "title": "الاشباه والنظائر فى النحو",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1316",
      "source": "https://archive.org/details/AAlexandrina-138194",
@@ -3400,7 +3408,7 @@
      "path": "_/138341-althfa-alhmydya-fa-allgha-alathmanya-22818.txt"
     },
     {
-     "title": "138372 - كتاب علم الادب",
+     "title": "كتاب علم الادب",
      "author": "شيخو، لويس",
      "year": "1886",
      "source": "https://archive.org/details/AAlexandrina-138372",
@@ -3412,7 +3420,7 @@
      "path": "_/138372-ktab-alm-aladb-24671.txt"
     },
     {
-     "title": "138549 - كتاب النوادر فى اللغة",
+     "title": "كتاب النوادر فى اللغة",
      "author": "الشرتونى، سعيد الخورى",
      "year": "1894",
      "source": "https://archive.org/details/AAlexandrina-138549",
@@ -3424,7 +3432,7 @@
      "path": "_/138549-ktab-alnwadr-fa-allgha-24672.txt"
     },
     {
-     "title": "138550 - الكواكب الدرية",
+     "title": "الكواكب الدرية",
      "author": "الحطاب، محمد بن محمد",
      "year": "1351",
      "source": "https://archive.org/details/AAlexandrina-138550",
@@ -3436,7 +3444,7 @@
      "path": "_/138550-alkwakb-aldrya-10745.txt"
     },
     {
-     "title": "138550 - الكواكب الدرية",
+     "title": "الكواكب الدرية",
      "author": "الحطاب، محمد بن محمد",
      "year": "1351",
      "source": "https://archive.org/details/AAlexandrina-138550",
@@ -3448,7 +3456,7 @@
      "path": "_/138550-alkwakb-aldrya-22686.txt"
     },
     {
-     "title": "138772 - دراية شرح هداية النحو",
+     "title": "دراية شرح هداية النحو",
      "author": "صديقى، محمد اسحق",
      "year": "1800",
      "source": "https://archive.org/details/AAlexandrina-138772",
@@ -3472,7 +3480,7 @@
      "path": "_/139500-shrh-mkhtsr-jda-ala-mtn-alajrwmya-22820.txt"
     },
     {
-     "title": "139991 - كتاب المخصص",
+     "title": "كتاب المخصص",
      "author": "ابن سيده، علي بن إسماعيل",
      "year": "1896",
      "source": "https://archive.org/details/AAlexandrina-139991",
@@ -3484,7 +3492,7 @@
      "path": "_/139991-ktab-almkhss-24673.txt"
     },
     {
-     "title": "139992 - كتاب المخصص",
+     "title": "كتاب المخصص",
      "author": "ابن سيده، علي بن إسماعيل",
      "year": "1896",
      "source": "https://archive.org/details/AAlexandrina-139992",
@@ -3508,7 +3516,7 @@
      "path": "_/139994-alttwr-alnhwa-llgha-alarbya-slsla-mhadrat-alqaha-f-lm-24560.txt"
     },
     {
-     "title": "140002 - نهج البلاغة",
+     "title": "نهج البلاغة",
      "author": "عبده، محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-140002",
@@ -3544,7 +3552,7 @@
      "path": "_/140207-aljz-alawl-althana-mn-ktab-alghyth-almsjm-fa-sh-tghra-22821.txt"
     },
     {
-     "title": "140332 - كتاب سيبويه",
+     "title": "كتاب سيبويه",
      "author": "السيرافي، الحسن بن عبد الله",
      "year": "1898",
      "source": "https://archive.org/details/AAlexandrina-140332",
@@ -3556,7 +3564,7 @@
      "path": "_/140332-ktab-sybwyh-22822.txt"
     },
     {
-     "title": "140333 - كتاب سيبويه",
+     "title": "كتاب سيبويه",
      "author": "السيرافي، الحسن بن عبد الله",
      "year": "1898",
      "source": "https://archive.org/details/AAlexandrina-140333",
@@ -3568,7 +3576,7 @@
      "path": "_/140333-ktab-sybwyh-22823.txt"
     },
     {
-     "title": "140413 - الكواكب الدرية",
+     "title": "الكواكب الدرية",
      "author": "الحطاب، محمد بن محمد",
      "year": "1351",
      "source": "https://archive.org/details/AAlexandrina-140413",
@@ -3616,7 +3624,7 @@
      "path": "_/140496-ktab-ghnya-altalb-wmnya-alraghb-fa-alnhw-walsrf-whrwf-22687.txt"
     },
     {
-     "title": "140509 - الخلاصة المشتهرة بالالفية",
+     "title": "الخلاصة المشتهرة بالالفية",
      "author": "ابن مالك، محمد بن عبد الله",
      "year": "1894",
      "source": "https://archive.org/details/AAlexandrina-140509",
@@ -3628,7 +3636,7 @@
      "path": "_/140509-alkhlasa-almshthra-balalfya-22824.txt"
     },
     {
-     "title": "140755 - خلاصة تهذيب الالفاظ العامية",
+     "title": "خلاصة تهذيب الالفاظ العامية",
      "author": "الدسوقى، محمد على",
      "year": "1924",
      "source": "https://archive.org/details/AAlexandrina-140755",
@@ -3652,7 +3660,7 @@
      "path": "_/140787-tarykh-aladab-alarbya-mn-nshatha-ala-ayamna-24471.txt"
     },
     {
-     "title": "140818 - كتاب فصيح اللغة العربية",
+     "title": "كتاب فصيح اللغة العربية",
      "author": "الهروي، محمد بن علي",
      "year": "1907",
      "source": "https://archive.org/details/AAlexandrina-140818",
@@ -3688,7 +3696,7 @@
      "path": "_/140833-mjmwa-almtwn-almshtml-ala-mhmat-alfnwn-22826.txt"
     },
     {
-     "title": "140987 - مفاتيح العلوم",
+     "title": "مفاتيح العلوم",
      "author": "الخوارزمي، محمد بن أحمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-140987",
@@ -3748,7 +3756,7 @@
      "path": "_/141008-alktab-aljlyl-almshhwr-bshrh-abn-aqyl-22688.txt"
     },
     {
-     "title": "141132 - هداية النحو",
+     "title": "هداية النحو",
      "author": "مطبع نامى",
      "year": "1294",
      "source": "https://archive.org/details/AAlexandrina-141132",
@@ -3760,7 +3768,7 @@
      "path": "_/141132-hdaya-alnhw-22828.txt"
     },
     {
-     "title": "141148 - كتاب نزهة الطرف فى علم الصرف",
+     "title": "كتاب نزهة الطرف فى علم الصرف",
      "author": "الميداني، أحمد بن محمد",
      "year": "1881",
      "source": "https://archive.org/details/AAlexandrina-141148",
@@ -3784,7 +3792,7 @@
      "path": "_/141238-aljz-alawl-althalth-mn-ktab-jmhra-allgha-24678.txt"
     },
     {
-     "title": "141305 - مقدمة لدرس لغة العرب",
+     "title": "مقدمة لدرس لغة العرب",
      "author": "العلايلى، عبد الله",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-141305",
@@ -3868,7 +3876,7 @@
      "path": "_/141494-ktab-njaa-alrad-wshraa-alward-fa-almtradf-walmtward-24681.txt"
     },
     {
-     "title": "141531 - البلغة فى اصول اللغة",
+     "title": "البلغة فى اصول اللغة",
      "author": "صديق حسن خان، محمد بن علي",
      "year": "1294",
      "source": "https://archive.org/details/AAlexandrina-141531",
@@ -3916,7 +3924,7 @@
      "path": "_/141941-mtn-alajrwmya-fa-qwaad-alm-alarbya-22835.txt"
     },
     {
-     "title": "142335 - مغنى اللبيب",
+     "title": "مغنى اللبيب",
      "author": "ابن هشام، عبد الله بن يوسف",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-142335",
@@ -3928,7 +3936,7 @@
      "path": "_/142335-mghna-allbyb-10748.txt"
     },
     {
-     "title": "142335 - مغنى اللبيب",
+     "title": "مغنى اللبيب",
      "author": "ابن هشام، عبد الله بن يوسف",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-142335",
@@ -3976,7 +3984,7 @@
      "path": "_/142785-myzan-aldhhb-fa-snaaa-shar-alarb-24683.txt"
     },
     {
-     "title": "142798 - فرائد اللغة",
+     "title": "فرائد اللغة",
      "author": "لامنس، هنري",
      "year": "1889",
      "source": "https://archive.org/details/AAlexandrina-142798",
@@ -4012,7 +4020,7 @@
      "path": "_/143329-shrh-fsws-alhkm-almsma-bmtla-khsws-alklm-f-alhkm-00020.txt"
     },
     {
-     "title": "143528 - هداية النحو - مع التعليقات",
+     "title": "هداية النحو - مع التعليقات",
      "author": "مطبع نظامى",
      "year": "1300",
      "source": "https://archive.org/details/AAlexandrina-143528",
@@ -4048,7 +4056,7 @@
      "path": "_/144542-ktab-maalm-alihtda-shrh-shwahd-qtr-alnda-wbl-alsda-24566.txt"
     },
     {
-     "title": "144544 - الجمل",
+     "title": "الجمل",
      "author": "الزجاجي، عبد الرحمن بن إسحاق",
      "year": "1926",
      "source": "https://archive.org/details/AAlexandrina-144544",
@@ -4072,7 +4080,7 @@
      "path": "_/144545-shrh-iydah-almshklat-ala-mtn-alistaarat-wylyh-a-alala-24568.txt"
     },
     {
-     "title": "144556 - كتاب فقه اللغة",
+     "title": "كتاب فقه اللغة",
      "author": "الثعالبي، أبو منصور عبد الملك",
      "year": "1923",
      "source": "https://archive.org/details/AAlexandrina-144556",
@@ -4084,7 +4092,7 @@
      "path": "_/144556-ktab-fqh-allgha-24685.txt"
     },
     {
-     "title": "144988 - اللفيف فى كل معنى طريف",
+     "title": "اللفيف فى كل معنى طريف",
      "author": "الشدياق، أحمد فارس بن يوسف",
      "year": "1300",
      "source": "https://archive.org/details/AAlexandrina-144988",
@@ -4096,7 +4104,7 @@
      "path": "_/144988-allfyf-fa-kl-mana-tryf-24569.txt"
     },
     {
-     "title": "145034 - كتاب علم الأدب مجلد- 1",
+     "title": "كتاب علم الأدب مجلد- 1",
      "author": "شيخو، لويس",
      "year": "1926",
      "source": "https://archive.org/details/AAlexandrina-145034",
@@ -4108,7 +4116,7 @@
      "path": "_/145034-ktab-alm-aladb-mjld-1-23170.txt"
     },
     {
-     "title": "145035 - كتاب علم الأدب مجلد- 2",
+     "title": "كتاب علم الأدب مجلد- 2",
      "author": "شيخو، لويس",
      "year": "1926",
      "source": "https://archive.org/details/AAlexandrina-145035",
@@ -4180,7 +4188,7 @@
      "path": "_/145359-hdha-ktab-alanmwdhj-fa-alm-alnhw-22838.txt"
     },
     {
-     "title": "145376 - كتاب علم الادب",
+     "title": "كتاب علم الادب",
      "author": "شيخو، لويس",
      "year": "1886",
      "source": "https://archive.org/details/AAlexandrina-145376",
@@ -4192,7 +4200,7 @@
      "path": "_/145376-ktab-alm-aladb-24687.txt"
     },
     {
-     "title": "145388 - شافية",
+     "title": "شافية",
      "author": "ابن الحاجب، عثمان بن عمر",
      "year": "1266",
      "source": "https://archive.org/details/AAlexandrina-145388",
@@ -4240,7 +4248,7 @@
      "path": "_/145513-ktab-bdya-alansha-walsfat-fa-almkatbat-walmraslat-24688.txt"
     },
     {
-     "title": "145539 - هداية النحو مع تعليقات",
+     "title": "هداية النحو مع تعليقات",
      "author": "مطبع نظامى",
      "year": "1276",
      "source": "https://archive.org/details/AAlexandrina-145539",
@@ -4252,7 +4260,7 @@
      "path": "_/145539-hdaya-alnhw-ma-talyqat-22840.txt"
     },
     {
-     "title": "145550 - تصحيح القاموس المحيط",
+     "title": "تصحيح القاموس المحيط",
      "author": "تيمور، احمد",
      "year": "1343",
      "source": "https://archive.org/details/AAlexandrina-145550",
@@ -4300,7 +4308,7 @@
      "path": "_/145685-almsbah-almnyr-fa-ghryb-alshrh-alkbyr-llrafaa-22843.txt"
     },
     {
-     "title": "145752 - سيالكوتى على المطول",
+     "title": "سيالكوتى على المطول",
      "author": "السيالكوتي، عبد الحكيم بن شمس الدين",
      "year": "1849",
      "source": "https://archive.org/details/AAlexandrina-145752",
@@ -4324,7 +4332,7 @@
      "path": "_/145760-shrh-altbyan-ala-dywan-aba-altyb-ahmd-bn-alhsyn-almtn-22844.txt"
     },
     {
-     "title": "145777 - كلمة فى اللغة العربية",
+     "title": "كلمة فى اللغة العربية",
      "author": "النشاشيبى، محمد اسعاف",
      "year": "1925",
      "source": "https://archive.org/details/AAlexandrina-145777",
@@ -4444,7 +4452,7 @@
      "path": "_/146496-ktab-aldra-alalfya-alm-alarbya-22850.txt"
     },
     {
-     "title": "146544 - [شرح الكافية",
+     "title": "[شرح الكافية",
      "author": "الرضي الأستراباذي، محمد بن الحسن",
      "year": "1310",
      "source": "https://archive.org/details/AAlexandrina-146544",
@@ -4456,7 +4464,7 @@
      "path": "_/146544-shrh-alkafya-22851.txt"
     },
     {
-     "title": "147122 - مطول على التلخيص",
+     "title": "مطول على التلخيص",
      "author": "التفتازاني، مسعود بن عمر",
      "year": "1310",
      "source": "https://archive.org/details/AAlexandrina-147122",
@@ -4468,7 +4476,7 @@
      "path": "_/147122-mtwl-ala-altlkhys-23172.txt"
     },
     {
-     "title": "147274 - الاشتقاق",
+     "title": "الاشتقاق",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-147274",
@@ -4528,7 +4536,7 @@
      "path": "_/147782-ktab-akhbar-alawl-fymn-tsrf-fa-msr-mn-arbab-aldwl-00022.txt"
     },
     {
-     "title": "147783 - الامالى الشجرية",
+     "title": "الامالى الشجرية",
      "author": "ابن الشجري، هبة الله بن علي",
      "year": "1349",
      "source": "https://archive.org/details/AAlexandrina-147783",
@@ -4540,7 +4548,7 @@
      "path": "_/147783-alamala-alshjrya-24575.txt"
     },
     {
-     "title": "147785 - كتاب المفصل فى النحو",
+     "title": "كتاب المفصل فى النحو",
      "author": "الزمخشري، محمود بن عمر",
      "year": "1304",
      "source": "https://archive.org/details/AAlexandrina-147785",
@@ -4564,7 +4572,7 @@
      "path": "_/147913-alajwba-aljlya-fy-alaswl-alnhwya-22855.txt"
     },
     {
-     "title": "148108 - كتاب من غاب عنه المطرب",
+     "title": "كتاب من غاب عنه المطرب",
      "author": "الثعالبي، عبد الملك بن محمد",
      "year": "1309",
      "source": "https://archive.org/details/AAlexandrina-148108",
@@ -4576,7 +4584,7 @@
      "path": "_/148108-ktab-mn-ghab-anh-almtrb-24690.txt"
     },
     {
-     "title": "148121 - مصباح",
+     "title": "مصباح",
      "author": "الجرجاني، عبد القاهر بن عبد الرحمن",
      "year": "1291",
      "source": "https://archive.org/details/AAlexandrina-148121",
@@ -4648,7 +4656,7 @@
      "path": "_/148405-aljz-alawl-mn-shrh-alaalm-alalama-walbhr-alfhama-why-00023.txt"
     },
     {
-     "title": "148737 - كتاب المقتضب",
+     "title": "كتاب المقتضب",
      "author": "عضيمة، محمد عبد الخالق",
      "year": "1386",
      "source": "https://archive.org/details/AAlexandrina-148737",
@@ -4708,7 +4716,7 @@
      "path": "_/149786-ktab-alsyasa-alshraya-fa-aslah-alraaa-walraya-00024.txt"
     },
     {
-     "title": "149805 - البستان وهو معجم لغوى",
+     "title": "البستان وهو معجم لغوى",
      "author": "البستانى، عبد الله",
      "year": "1927",
      "source": "https://archive.org/details/AAlexandrina-149805",
@@ -4744,7 +4752,7 @@
      "path": "_/149923-aarab-alfya-alamam-abn-malk-fa-alnhw-almsma-tmry-laar-22861.txt"
     },
     {
-     "title": "150073 - الاقصى القريب فى علم البيان",
+     "title": "الاقصى القريب فى علم البيان",
      "author": "التنوخي، محمد بن محمد",
      "year": "1327",
      "source": "https://archive.org/details/AAlexandrina-150073",
@@ -4768,7 +4776,7 @@
      "path": "_/150203-alsfr-alawl-alsaba-ashr-mn-ktab-almkhss-22862.txt"
     },
     {
-     "title": "150204 - شرح نهج البلاغة",
+     "title": "شرح نهج البلاغة",
      "author": "ابن أبي الحديد، عبد الحميد بن هبة الله",
      "year": "1329",
      "source": "https://archive.org/details/AAlexandrina-150204",
@@ -4780,7 +4788,7 @@
      "path": "_/150204-shrh-nhj-alblagha-23174.txt"
     },
     {
-     "title": "150205 - مصباح",
+     "title": "مصباح",
      "author": "المطرزي، ناصر بن عبد السيد",
      "year": "1261",
      "source": "https://archive.org/details/AAlexandrina-150205",
@@ -4804,7 +4812,7 @@
      "path": "_/150353-aljz-alawl-althalth-mn-ktab-alafaal-22864.txt"
     },
     {
-     "title": "150627 - كتاب علم الادب",
+     "title": "كتاب علم الادب",
      "author": "شيخو، لويس",
      "year": "1886",
      "source": "https://archive.org/details/AAlexandrina-150627",
@@ -4816,7 +4824,7 @@
      "path": "_/150627-ktab-alm-aladb-24691.txt"
     },
     {
-     "title": "150664 - كتاب من غاب عنه المطرب",
+     "title": "كتاب من غاب عنه المطرب",
      "author": "الثعالبي، عبد الملك بن محمد",
      "year": "1309",
      "source": "https://archive.org/details/AAlexandrina-150664",
@@ -4840,7 +4848,7 @@
      "path": "_/150670-almzhr-fa-alwm-allgha-wanwaaha-24577.txt"
     },
     {
-     "title": "150763 - حاشية شافية",
+     "title": "حاشية شافية",
      "author": "ابن الحاجب، عثمان بن عمر",
      "year": "1800",
      "source": "https://archive.org/details/AAlexandrina-150763",
@@ -4852,7 +4860,7 @@
      "path": "_/150763-hashya-shafya-22865.txt"
     },
     {
-     "title": "151177 - ضريرى",
+     "title": "ضريرى",
      "author": "القهندزى، على بن محمد",
      "year": "1291",
      "source": "https://archive.org/details/AAlexandrina-151177",
@@ -4876,7 +4884,7 @@
      "path": "_/151180-alsfr-alawl-alsaba-ashr-mn-ktab-almkhss-22867.txt"
     },
     {
-     "title": "151190 - كتاب الجمانة فى شرح الخزانة",
+     "title": "كتاب الجمانة فى شرح الخزانة",
      "author": "اليازجي، ناصيف بن عبد الله",
      "year": "1867",
      "source": "https://archive.org/details/AAlexandrina-151190",
@@ -4888,7 +4896,7 @@
      "path": "_/151190-ktab-aljmana-fa-shrh-alkhzana-10750.txt"
     },
     {
-     "title": "151190 - كتاب الجمانة فى شرح الخزانة",
+     "title": "كتاب الجمانة فى شرح الخزانة",
      "author": "اليازجي، ناصيف بن عبد الله",
      "year": "1867",
      "source": "https://archive.org/details/AAlexandrina-151190",
@@ -4900,7 +4908,7 @@
      "path": "_/151190-ktab-aljmana-fa-shrh-alkhzana-22691.txt"
     },
     {
-     "title": "151201 - كتاب المقتضب",
+     "title": "كتاب المقتضب",
      "author": "عضيمة، محمد عبد الخالق",
      "year": "1386",
      "source": "https://archive.org/details/AAlexandrina-151201",
@@ -4936,7 +4944,7 @@
      "path": "_/151568-thfa-alahbab-wtrfa-alashab-llamam-alshykh-mhmd-bn-m-a-22868.txt"
     },
     {
-     "title": "151578 - كتاب الانموذج فى النحو",
+     "title": "كتاب الانموذج فى النحو",
      "author": "الزمخشري، محمود بن عمر",
      "year": "1298",
      "source": "https://archive.org/details/AAlexandrina-151578",
@@ -4948,7 +4956,7 @@
      "path": "_/151578-ktab-alanmwdhj-fa-alnhw-22869.txt"
     },
     {
-     "title": "151940 - الفروق اللغوية",
+     "title": "الفروق اللغوية",
      "author": "العسكري، الحسن بن عبد الله",
      "year": "1353",
      "source": "https://archive.org/details/AAlexandrina-151940",
@@ -4996,7 +5004,7 @@
      "path": "_/151992-ghnya-altalb-w-mnya-alraghb-fa-alsrf-w-alnhw-w-hrwf-a-24580.txt"
     },
     {
-     "title": "151998 - زنجانى",
+     "title": "زنجانى",
      "author": "الزنجاني، عبد الوهاب بن إبراهيم",
      "year": "1800",
      "source": "https://archive.org/details/AAlexandrina-151998",
@@ -5032,7 +5040,7 @@
      "path": "_/152408-alsfr-alawl-alsaba-ashr-mn-ktab-almkhss-22872.txt"
     },
     {
-     "title": "153053 - شرح ادب الكاتب",
+     "title": "شرح ادب الكاتب",
      "author": "الرافعى، مصطفى صادق",
      "year": "1350",
      "source": "https://archive.org/details/AAlexandrina-153053",
@@ -5068,7 +5076,7 @@
      "path": "_/153158-aljz-althana-mn-hashya-alalama-alshhyr-walfhama-alnh-22873.txt"
     },
     {
-     "title": "153168 - هذا كتاب جامع الشواهد",
+     "title": "هذا كتاب جامع الشواهد",
      "author": "الشريف، محمد باقر",
      "year": "1298",
      "source": "https://archive.org/details/AAlexandrina-153168",
@@ -5116,7 +5124,7 @@
      "path": "_/153231-ktab-alfwad-alalwsya-ala-alrsala-alandlsya-24696.txt"
     },
     {
-     "title": "153233 - الامالى الشجرية",
+     "title": "الامالى الشجرية",
      "author": "ابن الشجري، هبة الله بن علي",
      "year": "1349",
      "source": "https://archive.org/details/AAlexandrina-153233",
@@ -5140,7 +5148,7 @@
      "path": "_/153956-alwm-alblagha-albyan-walmaana-walbdya-23212.txt"
     },
     {
-     "title": "154249 - هذا كتاب جمهرة الامثال",
+     "title": "هذا كتاب جمهرة الامثال",
      "author": "العسكري، الحسن بن عبد الله",
      "year": "1306",
      "source": "https://archive.org/details/AAlexandrina-154249",
@@ -5224,7 +5232,7 @@
      "path": "_/155092-ktab-alnhw-alwadh-fa-qwaad-allgha-alarbya-llmdars-alt-24583.txt"
     },
     {
-     "title": "155214 - القاموس المحيط",
+     "title": "القاموس المحيط",
      "author": "الفيروزآبادي، محمد بن يعقوب",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-155214",
@@ -5248,7 +5256,7 @@
      "path": "_/155546-ktab-mkhtsr-thdhyb-alalfaz-whw-mtn-ktab-alalfaz-24697.txt"
     },
     {
-     "title": "155688 - تحرير سنبت",
+     "title": "تحرير سنبت",
      "author": "حسين، خادم",
      "year": "1297",
      "source": "https://archive.org/details/AAlexandrina-155688",
@@ -5440,7 +5448,7 @@
      "path": "_/160809-ghsn-alban-almwrq-bmhsnat-albyan-23213.txt"
     },
     {
-     "title": "160822 - بناء الصرف",
+     "title": "بناء الصرف",
      "author": "علي خان، محمد عباس",
      "year": "1316",
      "source": "https://archive.org/details/AAlexandrina-160822",
@@ -5476,7 +5484,7 @@
      "path": "_/160836-alsfr-alawl-alsaba-ashr-mn-ktab-almkhss-22890.txt"
     },
     {
-     "title": "161374 - ملحة الاعراب",
+     "title": "ملحة الاعراب",
      "author": "الحريري، عبد الله بن قاسم",
      "year": "1907",
      "source": "https://archive.org/details/AAlexandrina-161374",
@@ -5524,7 +5532,7 @@
      "path": "_/161438-aljz-alawl-althana-mn-ktab-alghyth-almsjm-fa-sh-tghra-22892.txt"
     },
     {
-     "title": "161453 - كتاب الاعلام بمثلث الكلام",
+     "title": "كتاب الاعلام بمثلث الكلام",
      "author": "الشنقيطي، أحمد بن الأمين",
      "year": "1329",
      "source": "https://archive.org/details/AAlexandrina-161453",
@@ -5548,7 +5556,7 @@
      "path": "_/161454-hdha-ktab-altsryh-fa-alnhw-waltsryf-22894.txt"
     },
     {
-     "title": "161478 - هذا كتاب البهجة المرضية",
+     "title": "هذا كتاب البهجة المرضية",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1295",
      "source": "https://archive.org/details/AAlexandrina-161478",
@@ -5584,7 +5592,7 @@
      "path": "_/161886-shrh-alaalm-alalama-alhbr-albhr-alfhama-alamam-alqdwa-22897.txt"
     },
     {
-     "title": "161888 - الاشباه والنظائر فى النحو",
+     "title": "الاشباه والنظائر فى النحو",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1316",
      "source": "https://archive.org/details/AAlexandrina-161888",
@@ -5632,7 +5640,7 @@
      "path": "_/162002-ktab-mhyt-aldara-fa-alma-alarwd-walqafya-23177.txt"
     },
     {
-     "title": "162018 - كتاب فقه اللغة",
+     "title": "كتاب فقه اللغة",
      "author": "الثعالبي، عبد الملك بن محمد",
      "year": "1885",
      "source": "https://archive.org/details/AAlexandrina-162018",
@@ -5680,7 +5688,7 @@
      "path": "_/162355-drjat-alansha-aldrja-althanya-ktab-altlmydh-24701.txt"
     },
     {
-     "title": "162732 - كتاب الدروس النحوية",
+     "title": "كتاب الدروس النحوية",
      "author": "ناصف، حفنى",
      "year": "1914",
      "source": "https://archive.org/details/AAlexandrina-162732",
@@ -5764,7 +5772,7 @@
      "path": "_/163306-alsfr-alawl-alsaba-ashr-mn-ktab-almkhss-24590.txt"
     },
     {
-     "title": "163318 - كتاب كشاف اصطلاحات الفنون",
+     "title": "كتاب كشاف اصطلاحات الفنون",
      "author": "التهانوي، محمد بن علي",
      "year": "1862",
      "source": "https://archive.org/details/AAlexandrina-163318",
@@ -5776,7 +5784,7 @@
      "path": "_/163318-ktab-kshaf-astlahat-alfnwn-24702.txt"
     },
     {
-     "title": "163322 - هداية النحو",
+     "title": "هداية النحو",
      "author": "الواسطي، محمد عبد الله بن أحمد",
      "year": "1886",
      "source": "https://archive.org/details/AAlexandrina-163322",
@@ -5788,7 +5796,7 @@
      "path": "_/163322-hdaya-alnhw-22906.txt"
     },
     {
-     "title": "163329 - كتاب علم الادب",
+     "title": "كتاب علم الادب",
      "author": "شيخو، لويس",
      "year": "1897",
      "source": "https://archive.org/details/AAlexandrina-163329",
@@ -5800,7 +5808,7 @@
      "path": "_/163329-ktab-alm-aladb-24703.txt"
     },
     {
-     "title": "163654 - مغنى اللبيب",
+     "title": "مغنى اللبيب",
      "author": "ابن هشام، عبد الله بن يوسف",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-163654",
@@ -5812,7 +5820,7 @@
      "path": "_/163654-mghna-allbyb-24591.txt"
     },
     {
-     "title": "163736 - الفوائد الضيائية",
+     "title": "الفوائد الضيائية",
      "author": "الجامي، عبد الرحمن بن أحمد",
      "year": "1295",
      "source": "https://archive.org/details/AAlexandrina-163736",
@@ -5824,7 +5832,7 @@
      "path": "_/163736-alfwad-aldyaya-22907.txt"
     },
     {
-     "title": "164082 - مراح الارواح",
+     "title": "مراح الارواح",
      "author": "صاحب المراح، أحمد بن علي",
      "year": "1272",
      "source": "https://archive.org/details/AAlexandrina-164082",
@@ -5884,7 +5892,7 @@
      "path": "_/164093-hsn-alsnya-fa-alm-almaana-walbyan-walbdya-23215.txt"
     },
     {
-     "title": "164225 - كتاب الدروس النحوية",
+     "title": "كتاب الدروس النحوية",
      "author": "ناصف، حفنى",
      "year": "1911",
      "source": "https://archive.org/details/AAlexandrina-164225",
@@ -5920,7 +5928,7 @@
      "path": "_/164713-shrh-alalama-abn-aqyl-ala-alfya-alamam-jmal-aldyn-abn-22913.txt"
     },
     {
-     "title": "164716 - شرح الشافية فى التصريف",
+     "title": "شرح الشافية فى التصريف",
      "author": "النقرة كار، عبد الله بن محمد",
      "year": "1306",
      "source": "https://archive.org/details/AAlexandrina-164716",
@@ -5932,7 +5940,7 @@
      "path": "_/164716-shrh-alshafya-fa-altsryf-22914.txt"
     },
     {
-     "title": "164754 - كتاب الفاخر",
+     "title": "كتاب الفاخر",
      "author": "المفضل بن سلمة",
      "year": "1915",
      "source": "https://archive.org/details/AAlexandrina-164754",
@@ -5980,7 +5988,7 @@
      "path": "_/165107-hdha-hw-almjld-mn-mjldat-alarba-almsma-bfth-alqry-all-22915.txt"
     },
     {
-     "title": "165564 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165564",
@@ -5992,7 +6000,7 @@
      "path": "_/165564-mjla-almjma-alalma-alarba-24704.txt"
     },
     {
-     "title": "165565 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165565",
@@ -6004,7 +6012,7 @@
      "path": "_/165565-mjla-almjma-alalma-alarba-24705.txt"
     },
     {
-     "title": "165566 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165566",
@@ -6016,7 +6024,7 @@
      "path": "_/165566-mjla-almjma-alalma-alarba-24706.txt"
     },
     {
-     "title": "165567 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165567",
@@ -6028,7 +6036,7 @@
      "path": "_/165567-mjla-almjma-alalma-alarba-24707.txt"
     },
     {
-     "title": "165568 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165568",
@@ -6040,7 +6048,7 @@
      "path": "_/165568-mjla-almjma-alalma-alarba-24708.txt"
     },
     {
-     "title": "165569 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165569",
@@ -6052,7 +6060,7 @@
      "path": "_/165569-mjla-almjma-alalma-alarba-24709.txt"
     },
     {
-     "title": "165571 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165571",
@@ -6064,7 +6072,7 @@
      "path": "_/165571-mjla-almjma-alalma-alarba-24710.txt"
     },
     {
-     "title": "165573 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165573",
@@ -6076,7 +6084,7 @@
      "path": "_/165573-mjla-almjma-alalma-alarba-24473.txt"
     },
     {
-     "title": "165574 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165574",
@@ -6088,7 +6096,7 @@
      "path": "_/165574-mjla-almjma-alalma-alarba-24711.txt"
     },
     {
-     "title": "165575 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165575",
@@ -6100,7 +6108,7 @@
      "path": "_/165575-mjla-almjma-alalma-alarba-24712.txt"
     },
     {
-     "title": "165577 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165577",
@@ -6112,7 +6120,7 @@
      "path": "_/165577-mjla-almjma-alalma-alarba-24713.txt"
     },
     {
-     "title": "165578 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165578",
@@ -6124,7 +6132,7 @@
      "path": "_/165578-mjla-almjma-alalma-alarba-24714.txt"
     },
     {
-     "title": "165579 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165579",
@@ -6136,7 +6144,7 @@
      "path": "_/165579-mjla-almjma-alalma-alarba-24474.txt"
     },
     {
-     "title": "165583 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165583",
@@ -6148,7 +6156,7 @@
      "path": "_/165583-mjla-almjma-alalma-alarba-24715.txt"
     },
     {
-     "title": "165626 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165626",
@@ -6160,7 +6168,7 @@
      "path": "_/165626-mjla-almjma-alalma-alarba-24716.txt"
     },
     {
-     "title": "165637 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165637",
@@ -6172,7 +6180,7 @@
      "path": "_/165637-mjla-almjma-alalma-alarba-24717.txt"
     },
     {
-     "title": "165649 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165649",
@@ -6184,7 +6192,7 @@
      "path": "_/165649-mjla-almjma-alalma-alarba-24718.txt"
     },
     {
-     "title": "165662 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165662",
@@ -6196,7 +6204,7 @@
      "path": "_/165662-mjla-almjma-alalma-alarba-24719.txt"
     },
     {
-     "title": "165674 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165674",
@@ -6208,7 +6216,7 @@
      "path": "_/165674-mjla-almjma-alalma-alarba-24720.txt"
     },
     {
-     "title": "165687 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165687",
@@ -6220,7 +6228,7 @@
      "path": "_/165687-mjla-almjma-alalma-alarba-24721.txt"
     },
     {
-     "title": "165700 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165700",
@@ -6232,7 +6240,7 @@
      "path": "_/165700-mjla-almjma-alalma-alarba-24722.txt"
     },
     {
-     "title": "165713 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165713",
@@ -6244,7 +6252,7 @@
      "path": "_/165713-mjla-almjma-alalma-alarba-24723.txt"
     },
     {
-     "title": "165714 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165714",
@@ -6256,7 +6264,7 @@
      "path": "_/165714-mjla-almjma-alalma-alarba-24724.txt"
     },
     {
-     "title": "165716 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165716",
@@ -6268,7 +6276,7 @@
      "path": "_/165716-mjla-almjma-alalma-alarba-24725.txt"
     },
     {
-     "title": "165718 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165718",
@@ -6280,7 +6288,7 @@
      "path": "_/165718-mjla-almjma-alalma-alarba-24726.txt"
     },
     {
-     "title": "165719 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165719",
@@ -6292,7 +6300,7 @@
      "path": "_/165719-mjla-almjma-alalma-alarba-24727.txt"
     },
     {
-     "title": "165720 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165720",
@@ -6304,7 +6312,7 @@
      "path": "_/165720-mjla-almjma-alalma-alarba-24728.txt"
     },
     {
-     "title": "165722 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165722",
@@ -6316,7 +6324,7 @@
      "path": "_/165722-mjla-almjma-alalma-alarba-24729.txt"
     },
     {
-     "title": "165723 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165723",
@@ -6328,7 +6336,7 @@
      "path": "_/165723-mjla-almjma-alalma-alarba-24730.txt"
     },
     {
-     "title": "165724 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165724",
@@ -6340,7 +6348,7 @@
      "path": "_/165724-mjla-almjma-alalma-alarba-24731.txt"
     },
     {
-     "title": "165725 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165725",
@@ -6352,7 +6360,7 @@
      "path": "_/165725-mjla-almjma-alalma-alarba-24732.txt"
     },
     {
-     "title": "165726 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165726",
@@ -6364,7 +6372,7 @@
      "path": "_/165726-mjla-almjma-alalma-alarba-24475.txt"
     },
     {
-     "title": "165736 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165736",
@@ -6376,7 +6384,7 @@
      "path": "_/165736-mjla-almjma-alalma-alarba-24733.txt"
     },
     {
-     "title": "165747 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165747",
@@ -6388,7 +6396,7 @@
      "path": "_/165747-mjla-almjma-alalma-alarba-24734.txt"
     },
     {
-     "title": "165757 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165757",
@@ -6400,7 +6408,7 @@
      "path": "_/165757-mjla-almjma-alalma-alarba-24735.txt"
     },
     {
-     "title": "165767 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165767",
@@ -6412,7 +6420,7 @@
      "path": "_/165767-mjla-almjma-alalma-alarba-24736.txt"
     },
     {
-     "title": "165779 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165779",
@@ -6424,7 +6432,7 @@
      "path": "_/165779-mjla-almjma-alalma-alarba-24737.txt"
     },
     {
-     "title": "165791 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165791",
@@ -6436,7 +6444,7 @@
      "path": "_/165791-mjla-almjma-alalma-alarba-24738.txt"
     },
     {
-     "title": "165803 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165803",
@@ -6448,7 +6456,7 @@
      "path": "_/165803-mjla-almjma-alalma-alarba-24739.txt"
     },
     {
-     "title": "165826 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165826",
@@ -6460,7 +6468,7 @@
      "path": "_/165826-mjla-almjma-alalma-alarba-24740.txt"
     },
     {
-     "title": "165840 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165840",
@@ -6472,7 +6480,7 @@
      "path": "_/165840-mjla-almjma-alalma-alarba-24476.txt"
     },
     {
-     "title": "165854 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165854",
@@ -6484,7 +6492,7 @@
      "path": "_/165854-mjla-almjma-alalma-alarba-24741.txt"
     },
     {
-     "title": "165861 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165861",
@@ -6496,7 +6504,7 @@
      "path": "_/165861-mjla-almjma-alalma-alarba-24742.txt"
     },
     {
-     "title": "165862 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165862",
@@ -6508,7 +6516,7 @@
      "path": "_/165862-mjla-almjma-alalma-alarba-24743.txt"
     },
     {
-     "title": "165864 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165864",
@@ -6520,7 +6528,7 @@
      "path": "_/165864-mjla-almjma-alalma-alarba-24744.txt"
     },
     {
-     "title": "165865 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165865",
@@ -6532,7 +6540,7 @@
      "path": "_/165865-mjla-almjma-alalma-alarba-24745.txt"
     },
     {
-     "title": "165884 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165884",
@@ -6544,7 +6552,7 @@
      "path": "_/165884-mjla-almjma-alalma-alarba-24746.txt"
     },
     {
-     "title": "165906 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-165906",
@@ -6556,7 +6564,7 @@
      "path": "_/165906-mjla-almjma-alalma-alarba-24747.txt"
     },
     {
-     "title": "166115 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166115",
@@ -6568,7 +6576,7 @@
      "path": "_/166115-mjla-almjma-alalma-alarba-24748.txt"
     },
     {
-     "title": "166116 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166116",
@@ -6580,7 +6588,7 @@
      "path": "_/166116-mjla-almjma-alalma-alarba-24749.txt"
     },
     {
-     "title": "166117 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166117",
@@ -6592,7 +6600,7 @@
      "path": "_/166117-mjla-almjma-alalma-alarba-24477.txt"
     },
     {
-     "title": "166118 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166118",
@@ -6604,7 +6612,7 @@
      "path": "_/166118-mjla-almjma-alalma-alarba-24750.txt"
     },
     {
-     "title": "166120 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166120",
@@ -6616,7 +6624,7 @@
      "path": "_/166120-mjla-almjma-alalma-alarba-24478.txt"
     },
     {
-     "title": "166121 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166121",
@@ -6628,7 +6636,7 @@
      "path": "_/166121-mjla-almjma-alalma-alarba-24751.txt"
     },
     {
-     "title": "166122 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166122",
@@ -6640,7 +6648,7 @@
      "path": "_/166122-mjla-almjma-alalma-alarba-24752.txt"
     },
     {
-     "title": "166123 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166123",
@@ -6652,7 +6660,7 @@
      "path": "_/166123-mjla-almjma-alalma-alarba-24753.txt"
     },
     {
-     "title": "166124 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166124",
@@ -6664,7 +6672,7 @@
      "path": "_/166124-mjla-almjma-alalma-alarba-24754.txt"
     },
     {
-     "title": "166125 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166125",
@@ -6676,7 +6684,7 @@
      "path": "_/166125-mjla-almjma-alalma-alarba-24755.txt"
     },
     {
-     "title": "166126 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166126",
@@ -6688,7 +6696,7 @@
      "path": "_/166126-mjla-almjma-alalma-alarba-24756.txt"
     },
     {
-     "title": "166127 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166127",
@@ -6700,7 +6708,7 @@
      "path": "_/166127-mjla-almjma-alalma-alarba-24757.txt"
     },
     {
-     "title": "166128 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166128",
@@ -6712,7 +6720,7 @@
      "path": "_/166128-mjla-almjma-alalma-alarba-24758.txt"
     },
     {
-     "title": "166130 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166130",
@@ -6724,7 +6732,7 @@
      "path": "_/166130-mjla-almjma-alalma-alarba-24759.txt"
     },
     {
-     "title": "166188 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166188",
@@ -6736,7 +6744,7 @@
      "path": "_/166188-mjla-almjma-alalma-alarba-24760.txt"
     },
     {
-     "title": "166189 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166189",
@@ -6748,7 +6756,7 @@
      "path": "_/166189-mjla-almjma-alalma-alarba-24761.txt"
     },
     {
-     "title": "166191 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166191",
@@ -6760,7 +6768,7 @@
      "path": "_/166191-mjla-almjma-alalma-alarba-24762.txt"
     },
     {
-     "title": "166192 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166192",
@@ -6772,7 +6780,7 @@
      "path": "_/166192-mjla-almjma-alalma-alarba-24763.txt"
     },
     {
-     "title": "166193 - مجلة المجمع العلمى العربى",
+     "title": "مجلة المجمع العلمى العربى",
      "author": "المجمع العلمى العربى",
      "year": "1921",
      "source": "https://archive.org/details/AAlexandrina-166193",
@@ -6796,7 +6804,7 @@
      "path": "_/166330-ktab-altraz-almwsha-fa-snaaa-alansha-23217.txt"
     },
     {
-     "title": "166422 - كتاب المطول شرح التلخيص",
+     "title": "كتاب المطول شرح التلخيص",
      "author": "التفتازاني، مسعود بن عمر",
      "year": "1309",
      "source": "https://archive.org/details/AAlexandrina-166422",
@@ -6820,7 +6828,7 @@
      "path": "_/166565-ktab-almarwf-bdraya-shrh-hdaya-alnhw-22916.txt"
     },
     {
-     "title": "166920 - شرح ملا جامى",
+     "title": "شرح ملا جامى",
      "author": "الجامي، عبد الرحمن بن أحمد",
      "year": "1293",
      "source": "https://archive.org/details/AAlexandrina-166920",
@@ -6832,7 +6840,7 @@
      "path": "_/166920-shrh-mla-jama-22917.txt"
     },
     {
-     "title": "166939 - كتاب نظام الغريب",
+     "title": "كتاب نظام الغريب",
      "author": "برونله، بولس",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-166939",
@@ -6844,7 +6852,7 @@
      "path": "_/166939-ktab-nzam-alghryb-24765.txt"
     },
     {
-     "title": "166951 - كتاب نظام الغريب",
+     "title": "كتاب نظام الغريب",
      "author": "برونله، بولس",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-166951",
@@ -6856,7 +6864,7 @@
      "path": "_/166951-ktab-nzam-alghryb-24766.txt"
     },
     {
-     "title": "166979 - كتاب رأس الحكمة",
+     "title": "كتاب رأس الحكمة",
      "author": "علي بن أبي طالب",
      "year": "1309",
      "source": "https://archive.org/details/AAlexandrina-166979",
@@ -6880,7 +6888,7 @@
      "path": "_/166992-shrh-alfwakh-aljnya-ala-mtmma-alajrwmya-22918.txt"
     },
     {
-     "title": "167001 - مغنى اللبيب",
+     "title": "مغنى اللبيب",
      "author": "ابن هشام، عبد الله بن يوسف",
      "year": "1274",
      "source": "https://archive.org/details/AAlexandrina-167001",
@@ -6940,7 +6948,7 @@
      "path": "_/167688-ktab-jama-alfwad-alfrad-dhw-almnzl-alsna-shrh-alsha-b-22921.txt"
     },
     {
-     "title": "168496 - كتاب التقريب لاصول التعريب",
+     "title": "كتاب التقريب لاصول التعريب",
      "author": "الجزائري، طاهر بن صالح",
      "year": "1337",
      "source": "https://archive.org/details/AAlexandrina-168496",
@@ -6952,7 +6960,7 @@
      "path": "_/168496-ktab-altqryb-laswl-altaryb-24768.txt"
     },
     {
-     "title": "168505 - فوائد صمدية",
+     "title": "فوائد صمدية",
      "author": "بهاء الدين العاملي، محمد بن حسين",
      "year": "1260",
      "source": "https://archive.org/details/AAlexandrina-168505",
@@ -6964,7 +6972,7 @@
      "path": "_/168505-fwad-smdya-22922.txt"
     },
     {
-     "title": "168841 - المعول فى شرح المفصل",
+     "title": "المعول فى شرح المفصل",
      "author": "الأردبيلي، محمد بن عبد الغني",
      "year": "1904",
      "source": "https://archive.org/details/AAlexandrina-168841",
@@ -6976,7 +6984,7 @@
      "path": "_/168841-almawl-fa-shrh-almfsl-22923.txt"
     },
     {
-     "title": "168903 - مناظرة لغوية ادبية",
+     "title": "مناظرة لغوية ادبية",
      "author": "المغربى، عبد القادر",
      "year": "1355",
      "source": "https://archive.org/details/AAlexandrina-168903",
@@ -7024,7 +7032,7 @@
      "path": "_/168907-mqdma-shykh-jmal-aldyn-abn-alhajb-mshhwr-bshaf-lm-srf-22924.txt"
     },
     {
-     "title": "169190 - هذا كتاب جامع الشواهد",
+     "title": "هذا كتاب جامع الشواهد",
      "author": "الشريف، محمد باقر",
      "year": "1298",
      "source": "https://archive.org/details/AAlexandrina-169190",
@@ -7060,7 +7068,7 @@
      "path": "_/170333-mfsl-srf-arba-lsan-athmanynk-ak-mhm-blkh-22701.txt"
     },
     {
-     "title": "170343 - هذا كتاب شرح فصوص الحكم",
+     "title": "هذا كتاب شرح فصوص الحكم",
      "author": "قيصري، داوود بن محمود",
      "year": "1299",
      "source": "https://archive.org/details/AAlexandrina-170343",
@@ -7072,7 +7080,7 @@
      "path": "_/170343-hdha-ktab-shrh-fsws-alhkm-00029.txt"
     },
     {
-     "title": "170358 - الجلد الاول من المحرم",
+     "title": "الجلد الاول من المحرم",
      "author": "محرم",
      "year": "1898",
      "source": "https://archive.org/details/AAlexandrina-170358",
@@ -7084,7 +7092,7 @@
      "path": "_/170358-aljld-alawl-mn-almhrm-22927.txt"
     },
     {
-     "title": "170370 - قوانين دستكرى",
+     "title": "قوانين دستكرى",
      "author": "دستكرى، غلام",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-170370",
@@ -7132,7 +7140,7 @@
      "path": "_/171971-almzhr-fa-alwm-allgha-wanwaaha-24595.txt"
     },
     {
-     "title": "174514 - البيان والتبيين",
+     "title": "البيان والتبيين",
      "author": "هارون، عبد السلام محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-174514",
@@ -7144,7 +7152,7 @@
      "path": "_/174514-albyan-waltbyyn-23218.txt"
     },
     {
-     "title": "180515 - شرح مفصل الزمخشرى",
+     "title": "شرح مفصل الزمخشرى",
      "author": "ابن يعيش، يعيش بن علي",
      "year": "1877",
      "source": "https://archive.org/details/AAlexandrina-180515",
@@ -7156,7 +7164,7 @@
      "path": "_/180515-shrh-mfsl-alzmkhshra-10752.txt"
     },
     {
-     "title": "180515 - شرح مفصل الزمخشرى",
+     "title": "شرح مفصل الزمخشرى",
      "author": "ابن يعيش، يعيش بن علي",
      "year": "1877",
      "source": "https://archive.org/details/AAlexandrina-180515",
@@ -7168,7 +7176,7 @@
      "path": "_/180515-shrh-mfsl-alzmkhshra-22693.txt"
     },
     {
-     "title": "180835 - رسائل البلغاء",
+     "title": "رسائل البلغاء",
      "author": "كرد علي، محمد",
      "year": "1913",
      "source": "https://archive.org/details/AAlexandrina-180835",
@@ -7216,7 +7224,7 @@
      "path": "_/187899-thdhyb-alkaml-fa-allgha-waladb-24770.txt"
     },
     {
-     "title": "187920 - الاضداد فى اللغة",
+     "title": "الاضداد فى اللغة",
      "author": "ابن الأنباري، محمد بن القاسم",
      "year": "1907",
      "source": "https://archive.org/details/AAlexandrina-187920",
@@ -7288,7 +7296,7 @@
      "path": "_/194243-ktab-akhbar-alawl-fymn-tsrf-fa-msr-mn-arbab-aldwl-00005.txt"
     },
     {
-     "title": "194257 - نهج البلاغة",
+     "title": "نهج البلاغة",
      "author": "الشريف الرضي، محمد بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-194257",
@@ -7300,7 +7308,7 @@
      "path": "_/194257-nhj-alblagha-23180.txt"
     },
     {
-     "title": "194258 - نهج البلاغة",
+     "title": "نهج البلاغة",
      "author": "الشريف الرضي، محمد بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-194258",
@@ -7324,7 +7332,7 @@
      "path": "_/195099-ktab-alkhdma-almdrsya-fa-tshyl-srf-wnhw-allgha-alarby-24596.txt"
     },
     {
-     "title": "195100 - كتاب التعريفات",
+     "title": "كتاب التعريفات",
      "author": "الجرجاني، علي بن محمد",
      "year": "1903",
      "source": "https://archive.org/details/AAlexandrina-195100",
@@ -7420,7 +7428,7 @@
      "path": "_/195108-ktab-almsbah-almnyr-fa-ghryb-alshrh-alkbyr-llrafaa-22703.txt"
     },
     {
-     "title": "195110 - متن الالفية",
+     "title": "متن الالفية",
      "author": "ابن مالك، محمد بن عبد الله",
      "year": "1901",
      "source": "https://archive.org/details/AAlexandrina-195110",
@@ -7456,7 +7464,7 @@
      "path": "_/195121-ktab-aajb-alajb-fa-shrh-lamya-alarb-23221.txt"
     },
     {
-     "title": "195123 - متن التلخيص",
+     "title": "متن التلخيص",
      "author": "القزويني، محمد بن عبد الرحمن",
      "year": "1904",
      "source": "https://archive.org/details/AAlexandrina-195123",
@@ -7468,7 +7476,7 @@
      "path": "_/195123-mtn-altlkhys-23182.txt"
     },
     {
-     "title": "195125 - أدب الكاتب",
+     "title": "أدب الكاتب",
      "author": "ابن قتيبة، عبد الله بن مسلم",
      "year": "1927",
      "source": "https://archive.org/details/AAlexandrina-195125",
@@ -7480,7 +7488,7 @@
      "path": "_/195125-adb-alkatb-24599.txt"
     },
     {
-     "title": "195127 - كتاب فلسفة البلاغة",
+     "title": "كتاب فلسفة البلاغة",
      "author": "ضومط، جبر",
      "year": "1898",
      "source": "https://archive.org/details/AAlexandrina-195127",
@@ -7492,7 +7500,7 @@
      "path": "_/195127-ktab-flsfa-alblagha-23183.txt"
     },
     {
-     "title": "195177 - معراج البيان",
+     "title": "معراج البيان",
      "author": "سلامه، علام",
      "year": "1926",
      "source": "https://archive.org/details/AAlexandrina-195177",
@@ -7504,7 +7512,7 @@
      "path": "_/195177-maraj-albyan-23222.txt"
     },
     {
-     "title": "195179 - ثلاث كتب فى الاضداد",
+     "title": "ثلاث كتب فى الاضداد",
      "author": "الأصمعي، عبد الملك بن قريب",
      "year": "1912",
      "source": "https://archive.org/details/AAlexandrina-195179",
@@ -7516,7 +7524,7 @@
      "path": "_/195179-thlath-ktb-fa-aladdad-24773.txt"
     },
     {
-     "title": "196367 - البيان والتبيين",
+     "title": "البيان والتبيين",
      "author": "الجاحظ",
      "year": "1913",
      "source": "https://archive.org/details/AAlexandrina-196367",
@@ -7540,7 +7548,7 @@
      "path": "_/196368-ktab-njaa-alrad-wshraa-alward-fa-almtradf-walmtward-24774.txt"
     },
     {
-     "title": "196385 - الخصائص",
+     "title": "الخصائص",
      "author": "ابن جني، عثمان",
      "year": "1913",
      "source": "https://archive.org/details/AAlexandrina-196385",
@@ -7552,7 +7560,7 @@
      "path": "_/196385-alkhsas-10753.txt"
     },
     {
-     "title": "196385 - الخصائص",
+     "title": "الخصائص",
      "author": "ابن جني، عثمان",
      "year": "1913",
      "source": "https://archive.org/details/AAlexandrina-196385",
@@ -7624,7 +7632,7 @@
      "path": "_/196403-ktab-almsbah-almnyr-fa-ghryb-alshrh-alkbyr-llrafaa-22938.txt"
     },
     {
-     "title": "196404 - مختار الصحاح",
+     "title": "مختار الصحاح",
      "author": "الرازي، محمد بن أبي بكر",
      "year": "1920",
      "source": "https://archive.org/details/AAlexandrina-196404",
@@ -7636,7 +7644,7 @@
      "path": "_/196404-mkhtar-alshah-24456.txt"
     },
     {
-     "title": "196405 - مختار الصحاح",
+     "title": "مختار الصحاح",
      "author": "الرازي، محمد بن أبي بكر",
      "year": "1926",
      "source": "https://archive.org/details/AAlexandrina-196405",
@@ -7696,7 +7704,7 @@
      "path": "_/196419-ktab-almsbah-almnyr-fa-ghryb-alshrh-alkbyr-llrafaa-24500.txt"
     },
     {
-     "title": "196420 - مختار الصحاح",
+     "title": "مختار الصحاح",
      "author": "الرازي، محمد بن أبي بكر",
      "year": "1919",
      "source": "https://archive.org/details/AAlexandrina-196420",
@@ -7708,7 +7716,7 @@
      "path": "_/196420-mkhtar-alshah-24457.txt"
     },
     {
-     "title": "196421 - مختار الصحاح",
+     "title": "مختار الصحاح",
      "author": "الرازي، محمد بن أبي بكر",
      "year": "1918",
      "source": "https://archive.org/details/AAlexandrina-196421",
@@ -7720,7 +7728,7 @@
      "path": "_/196421-mkhtar-alshah-24501.txt"
     },
     {
-     "title": "196428 - حاشية المطول",
+     "title": "حاشية المطول",
      "author": "جلبى، حسن",
      "year": "1891",
      "source": "https://archive.org/details/AAlexandrina-196428",
@@ -7744,7 +7752,7 @@
      "path": "_/196437-hashya-alsban-ala-shrh-alashmwna-ala-alfya-alamam-wal-22942.txt"
     },
     {
-     "title": "197421 - كتاب شذا العرف فى فن الصرف",
+     "title": "كتاب شذا العرف فى فن الصرف",
      "author": "الحملاوى، احمد",
      "year": "1927",
      "source": "https://archive.org/details/AAlexandrina-197421",
@@ -7756,7 +7764,7 @@
      "path": "_/197421-ktab-shdha-alarf-fa-fn-alsrf-24601.txt"
     },
     {
-     "title": "197460 - كتاب مفتاح العلوم",
+     "title": "كتاب مفتاح العلوم",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1929",
      "source": "https://archive.org/details/AAlexandrina-197460",
@@ -7768,7 +7776,7 @@
      "path": "_/197460-ktab-mftah-alalwm-24602.txt"
     },
     {
-     "title": "197466 - البيان والتبيين",
+     "title": "البيان والتبيين",
      "author": "الخطيب، محب الدين",
      "year": "1913",
      "source": "https://archive.org/details/AAlexandrina-197466",
@@ -7804,7 +7812,7 @@
      "path": "_/199717-ktab-nhj-alblagha-whw-yhtwa-ala-mraslat-amyr-alm-alhk-23185.txt"
     },
     {
-     "title": "199757 - كتاب نهج البلاغة",
+     "title": "كتاب نهج البلاغة",
      "author": "الشريف الرضي، محمد بن الحسين",
      "year": "1889",
      "source": "https://archive.org/details/AAlexandrina-199757",
@@ -7828,7 +7836,7 @@
      "path": "_/200927-akhtlaf-mlwha-myah-bad-msarf-ra-qsm-awl-tbaa-lakht-al-22943.txt"
     },
     {
-     "title": "202993 - ادب اللغة العربية",
+     "title": "ادب اللغة العربية",
      "author": "المرصفي، محمد حسن نائل",
      "year": "1908",
      "source": "https://archive.org/details/AAlexandrina-202993",
@@ -7840,7 +7848,7 @@
      "path": "_/202993-adb-allgha-alarbya-24777.txt"
     },
     {
-     "title": "203009 - الاقتضاب فى شرح ادب الكتاب",
+     "title": "الاقتضاب فى شرح ادب الكتاب",
      "author": "البطليوسي، عبد الله بن محمد",
      "year": "1901",
      "source": "https://archive.org/details/AAlexandrina-203009",
@@ -7864,7 +7872,7 @@
      "path": "_/203025-thdhyb-alkaml-fa-allgha-waladb-24778.txt"
     },
     {
-     "title": "209439 - امالى",
+     "title": "امالى",
      "author": "عبد الرازق، على",
      "year": "1912",
      "source": "https://archive.org/details/AAlexandrina-209439",
@@ -7936,7 +7944,7 @@
      "path": "_/210566-hashya-alsjaaa-ala-shrh-alqtr-lmlfh-abn-hsham-22945.txt"
     },
     {
-     "title": "221467 - الشرع واللغة",
+     "title": "الشرع واللغة",
      "author": "شاكر، أحمد محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-221467",
@@ -7972,7 +7980,7 @@
      "path": "_/223842-awraq-albrda-alarbya-bdar-alktb-almsrya-24781.txt"
     },
     {
-     "title": "223883 - كتاب جمهرة اللغة",
+     "title": "كتاب جمهرة اللغة",
      "author": "إبن دريد، محمد بن الحسن",
      "year": "1925",
      "source": "https://archive.org/details/AAlexandrina-223883",
@@ -8044,7 +8052,7 @@
      "path": "_/223973-awraq-albrda-alarbya-bdar-alktb-almsrya-24785.txt"
     },
     {
-     "title": "405550 - المجمل فى الاملاء",
+     "title": "المجمل فى الاملاء",
      "author": "ابو نعامة، ابو النور محمد",
      "year": "1428",
      "source": "https://archive.org/details/AAlexandrina-405550",
@@ -8820,7 +8828,7 @@
     },
     {
      "title": "Arabic Syriac glossary",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1800",
      "source": "",
      "quality": null,
@@ -8828,7 +8836,8 @@
      "bytes": 37114,
      "section": "العلوم العربية",
      "collection": "archive-ar-pd-part4",
-     "path": "a/arabic-syriac-glossary-06309.txt"
+     "path": "a/arabic-syriac-glossary-06309.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "عربى انترميديت كورس = Arabic intermediate course",
@@ -9170,7 +9179,7 @@
     },
     {
      "title": "[Collection of works on Arabic grammar]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -9178,11 +9187,12 @@
      "bytes": 45373,
      "section": "العلوم العربية",
      "collection": "archive-ar-pd-part4",
-     "path": "c/collection-of-works-on-arabic-grammar-06361.txt"
+     "path": "c/collection-of-works-on-arabic-grammar-06361.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[Collection of works on Arabic grammar]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "https://archive.org/details/ldpd_14642750_000",
      "quality": 0.02,
@@ -9190,7 +9200,8 @@
      "bytes": 47781,
      "section": "العلوم العربية",
      "collection": "nahw",
-     "path": "c/collection-of-works-on-arabic-grammar-22986.txt"
+     "path": "c/collection-of-works-on-arabic-grammar-22986.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Commentaires sur le Diwan d'al-ansâ, d'après les manuscrits du Caire, d'Alep, de Beyrouth et de Berlin",
@@ -9429,7 +9440,7 @@
     },
     {
      "title": "ذكريات شارلوك هولمز 01 ذو الغرة الفضية",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -9437,11 +9448,12 @@
      "bytes": 59630,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "d/dhkryat-sharlwk-hwlmz-01-dhw-alghra-alfdya-34346.txt"
+     "path": "d/dhkryat-sharlwk-hwlmz-01-dhw-alghra-alfdya-34346.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ذكريات شارلوك هولمز 02 لغز الطرد البريدي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -9449,7 +9461,8 @@
      "bytes": 77759,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "d/dhkryat-sharlwk-hwlmz-02-lghz-altrd-albrydy-35556.txt"
+     "path": "d/dhkryat-sharlwk-hwlmz-02-lghz-altrd-albrydy-35556.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ذيل اقرب الموارد",
@@ -9621,7 +9634,7 @@
     },
     {
      "title": "دروس اللغة العربية 03",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -9629,7 +9642,8 @@
      "bytes": 75862,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "d/drws-allgha-alarbya-03-37036.txt"
+     "path": "d/drws-allgha-alarbya-03-37036.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "دروس الصرف والنحو",
@@ -9947,7 +9961,7 @@
     },
     {
      "title": "[Fragment of an Arabic grammar]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1830",
      "source": "https://archive.org/details/ldpd_15467906_000",
      "quality": 0.03,
@@ -9955,7 +9969,8 @@
      "bytes": 21019,
      "section": "العلوم العربية",
      "collection": "nahw",
-     "path": "f/fragment-of-an-arabic-grammar-22987.txt"
+     "path": "f/fragment-of-an-arabic-grammar-22987.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "فتح المالك بما يتعلق بقول الناس وهو كذلك فتح المالك بما يتعلق بقول الناس وهو كذلك",
@@ -10146,7 +10161,7 @@
     },
     {
      "title": "Gospels. Questions and answers about Arabic grammar",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1600",
      "source": "",
      "quality": null,
@@ -10154,11 +10169,12 @@
      "bytes": 260521,
      "section": "العلوم العربية",
      "collection": "archive-ar-pd-part4",
-     "path": "g/gospels-questions-and-answers-about-arabic-grammar-06315.txt"
+     "path": "g/gospels-questions-and-answers-about-arabic-grammar-06315.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Gospels. Questions and answers about Arabic grammar",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1600",
      "source": "https://archive.org/details/lewis_o_164",
      "quality": 0.05,
@@ -10166,7 +10182,8 @@
      "bytes": 260554,
      "section": "العلوم العربية",
      "collection": "nahw",
-     "path": "g/gospels-questions-and-answers-about-arabic-grammar-22950.txt"
+     "path": "g/gospels-questions-and-answers-about-arabic-grammar-22950.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Grammaíre de la langue arabe vulgaire et littérale;",
@@ -10189,7 +10206,7 @@
    "files": [
     {
      "title": "الحاجة القصوى للتحدث بالفصحى",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1444",
      "source": "https://archive.org/details/AlFusha",
      "quality": 0.2,
@@ -10197,7 +10214,8 @@
      "bytes": 125201,
      "section": "العلوم العربية",
      "collection": "library-part4",
-     "path": "h/al-haja-alqswa-llthdth-balfsha-24491.txt"
+     "path": "h/al-haja-alqswa-llthdth-balfsha-24491.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Ḥāshiyah al Sharīfīyah 'alaʹ al Sharḥ al Muṭawwal",
@@ -11420,7 +11438,7 @@
     },
     {
      "title": "ʻIlm al badīʻ",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -11428,7 +11446,8 @@
      "bytes": 64172,
      "section": "العلوم العربية",
      "collection": "archive-ar-pd-part4",
-     "path": "i/ilm-al-badi-06396.txt"
+     "path": "i/ilm-al-badi-06396.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Image 1 of Al-Sufi's Book of the Constellations of the Fixed Stars, followed by Maxims, and al-Qazwini's The",
@@ -12238,7 +12257,7 @@
     },
     {
      "title": "Khams rasil",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1883",
      "source": "https://archive.org/details/khamsrasil00slsnuoft",
      "quality": 0.16,
@@ -12246,11 +12265,12 @@
      "bytes": 651500,
      "section": "العلوم العربية",
      "collection": "library-part1",
-     "path": "k/khams-rasil-21441.txt"
+     "path": "k/khams-rasil-21441.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Khams rasil",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1883",
      "source": "https://archive.org/details/khamsrasil00slsnuoft",
      "quality": 0.15,
@@ -12258,7 +12278,8 @@
      "bytes": 651500,
      "section": "العلوم العربية",
      "collection": "library-part4",
-     "path": "k/khams-rasil-24811.txt"
+     "path": "k/khams-rasil-24811.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Khamsu ras'il",
@@ -12370,7 +12391,7 @@
     },
     {
      "title": "Kitāb al ʻahd al jadīd yaʻnī injil al muqaddas li rabbina Yasūʻ al Masīḥ",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1831",
      "source": "",
      "quality": null,
@@ -12378,11 +12399,12 @@
      "bytes": 804615,
      "section": "العلوم العربية",
      "collection": "archive-ar-pd-part4",
-     "path": "k/kitab-al-ahd-al-jadid-ya-ni-injil-al-muqaddas-li-rabbina-yas-06335.txt"
+     "path": "k/kitab-al-ahd-al-jadid-ya-ni-injil-al-muqaddas-li-rabbina-yas-06335.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Kitāb al-ʻahd al jadīd yaʻnī injil al-muqaddas li-rabbina Yasūʻ al-Masīḥ",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1831",
      "source": "https://archive.org/details/kitabalahdaljadi00unse_0",
      "quality": 0.12,
@@ -12390,7 +12412,8 @@
      "bytes": 796113,
      "section": "العلوم العربية",
      "collection": "library-part4",
-     "path": "k/kitab-al-ahd-al-jadid-ya-ni-injil-al-muqaddas-li-rabbina-yas-24606.txt"
+     "path": "k/kitab-al-ahd-al-jadid-ya-ni-injil-al-muqaddas-li-rabbina-yas-24606.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Kitâb al-Amânât wa'l-I'tiqâdât",
@@ -12490,7 +12513,7 @@
     },
     {
      "title": "Kitāb nafīs yufṣaḥu fīhi ʻan al lughah al Turkīyah",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1750",
      "source": "",
      "quality": null,
@@ -12498,7 +12521,8 @@
      "bytes": 45767,
      "section": "العلوم العربية",
      "collection": "archive-ar-pd-part4",
-     "path": "k/kitab-nafis-yufsahu-fihi-an-al-lughah-al-turkiyah-06336.txt"
+     "path": "k/kitab-nafis-yufsahu-fihi-an-al-lughah-al-turkiyah-06336.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Kitāb Qāmūs al lughah",
@@ -12742,7 +12766,7 @@
     },
     {
      "title": "Kitbu 'l tlm 'l Mashi; [a book containing an exhibition of Christian doctrine according to the Holy",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1833",
      "source": "https://archive.org/details/kitbultlmlmashia00malt",
      "quality": 0.14,
@@ -12750,7 +12774,8 @@
      "bytes": 226566,
      "section": "العلوم العربية",
      "collection": "library-part4",
-     "path": "k/kitbu-l-tlm-l-mashi-a-book-containing-an-exhibition-of-chris-24827.txt"
+     "path": "k/kitbu-l-tlm-l-mashi-a-book-containing-an-exhibition-of-chris-24827.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كمال البلاغة وهو رسائل شمس المعالى قابوس بن و ميد وغ",
@@ -13162,7 +13187,7 @@
     },
     {
      "title": "كتاب الكناش في علم النحو والصرف",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -13170,7 +13195,8 @@
      "bytes": 1106969,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/ktab-alknash-fy-alm-alnhw-walsrf-36763.txt"
+     "path": "k/ktab-alknash-fy-alm-alnhw-walsrf-36763.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب اللامات اللامات",
@@ -13402,7 +13428,7 @@
     },
     {
      "title": "كتاب النحو الواضح في قواعد اللغة العربية 01",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -13410,11 +13436,12 @@
      "bytes": 199152,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/ktab-alnhw-alwadh-fy-qwaad-allgha-alarbya-01-35377.txt"
+     "path": "k/ktab-alnhw-alwadh-fy-qwaad-allgha-alarbya-01-35377.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب النحو الواضح في قواعد اللغة العربية 02",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -13422,11 +13449,12 @@
      "bytes": 255260,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/ktab-alnhw-alwadh-fy-qwaad-allgha-alarbya-02-38052.txt"
+     "path": "k/ktab-alnhw-alwadh-fy-qwaad-allgha-alarbya-02-38052.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب النحو الواضح في قواعد اللغة العربية 03",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -13434,7 +13462,8 @@
      "bytes": 210426,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/ktab-alnhw-alwadh-fy-qwaad-allgha-alarbya-03-38053.txt"
+     "path": "k/ktab-alnhw-alwadh-fy-qwaad-allgha-alarbya-03-38053.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب القاموس المحيط والقابوس الوسيط فى اللغة",
@@ -13666,7 +13695,7 @@
     },
     {
      "title": "كتاب الطراز المتضمن لأسرار البلاغة وعلوم حقائق الاعجاز 01",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -13674,11 +13703,12 @@
      "bytes": 412974,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/ktab-altraz-almtdmn-lasrar-alblagha-walwm-hqaq-alaajaz-01-35376.txt"
+     "path": "k/ktab-altraz-almtdmn-lasrar-alblagha-walwm-hqaq-alaajaz-01-35376.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب الطراز المتضمن لأسرار البلاغة وعلوم حقائق الاعجاز 02",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -13686,11 +13716,12 @@
      "bytes": 424737,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/ktab-altraz-almtdmn-lasrar-alblagha-walwm-hqaq-alaajaz-02-38050.txt"
+     "path": "k/ktab-altraz-almtdmn-lasrar-alblagha-walwm-hqaq-alaajaz-02-38050.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب الطراز المتضمن لأسرار البلاغة وعلوم حقائق الاعجاز 03",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -13698,7 +13729,8 @@
      "bytes": 429951,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/ktab-altraz-almtdmn-lasrar-alblagha-walwm-hqaq-alaajaz-03-38051.txt"
+     "path": "k/ktab-altraz-almtdmn-lasrar-alblagha-walwm-hqaq-alaajaz-03-38051.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب الطراز الموشى فى صناعة الانشا",
@@ -14038,7 +14070,7 @@
     },
     {
      "title": "كتاب جمل الصرف",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1854",
      "source": "https://archive.org/details/princeton_aco000075_hi",
      "quality": 0.05,
@@ -14046,7 +14078,8 @@
      "bytes": 224667,
      "section": "العلوم العربية",
      "collection": "nahw",
-     "path": "k/ktab-jml-alsrf-22996.txt"
+     "path": "k/ktab-jml-alsrf-22996.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب جنان الجناس فى علم البديع",
@@ -14542,7 +14575,7 @@
     },
     {
      "title": "كورت فينوغوت #المسلخ رقم 05@@",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -14550,7 +14583,8 @@
      "bytes": 442652,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/kwrt-fynwghwt-almslkh-rqm-05-39533.txt"
+     "path": "k/kwrt-fynwghwt-almslkh-rqm-05-39533.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -14597,7 +14631,7 @@
     },
     {
      "title": "اللمع في اللغة",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -14605,7 +14639,8 @@
      "bytes": 190137,
      "section": "العلوم العربية",
      "collection": "wikisource-ar-part1",
-     "path": "l/al-lma-fy-allgha-01589.txt"
+     "path": "l/al-lma-fy-allgha-01589.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "لباب الآداب لأسامة بن منقذ",
@@ -14712,7 +14747,7 @@
    "files": [
     {
      "title": "الماء في الفكر الاسلامي والأدب العربي محمد بن عبد العزيز بنعبد الله",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -14720,11 +14755,12 @@
      "bytes": 852641,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/al-ma-fy-alfkr-alaslamy-waladb-alarby-mhmd-bn-abd-alazyz-bna-36978.txt"
+     "path": "m/al-ma-fy-alfkr-alaslamy-waladb-alarby-mhmd-bn-abd-alazyz-bna-36978.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "المعجم",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -14732,11 +14768,12 @@
      "bytes": 1545967,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/al-majm-34485.txt"
+     "path": "m/al-majm-34485.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "المعجم الكبير (عربي و اردو)",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -14744,7 +14781,8 @@
      "bytes": 431473,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/al-majm-alkbyr-arby-w-ardw-35607.txt"
+     "path": "m/al-majm-alkbyr-arby-w-ardw-35607.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "المعجم الموضوعي لنهج البلاغة",
@@ -14940,7 +14978,7 @@
     },
     {
      "title": "المحيط في اللغة - الصاحب بن عباد",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -14948,7 +14986,8 @@
      "bytes": 705487,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/al-mhyt-fy-allgha-alsahb-bn-abad-38274.txt"
+     "path": "m/al-mhyt-fy-allgha-alsahb-bn-abad-38274.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Miṣbāh fī al naḥw",
@@ -15252,7 +15291,7 @@
     },
     {
      "title": "معجم أدباء الأطباء (1946) - محمد خليلي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -15260,11 +15299,12 @@
      "bytes": 127521,
      "section": "العلوم العربية",
      "collection": "wikisource-ar-part1",
-     "path": "m/majm-adba-alatba-1946-mhmd-khlyly-01593.txt"
+     "path": "m/majm-adba-alatba-1946-mhmd-khlyly-01593.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "معجم الأطباء",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -15272,11 +15312,12 @@
      "bytes": 1278,
      "section": "العلوم العربية",
      "collection": "wikisource-ar-part1",
-     "path": "m/majm-alatba-01595.txt"
+     "path": "m/majm-alatba-01595.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "معجم الأطباء (1942) -أحمد عيسى",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -15284,11 +15325,12 @@
      "bytes": 1312339,
      "section": "العلوم العربية",
      "collection": "wikisource-ar-part1",
-     "path": "m/majm-alatba-1942-ahmd-aysa-01594.txt"
+     "path": "m/majm-alatba-1942-ahmd-aysa-01594.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "معجم العين",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -15296,11 +15338,12 @@
      "bytes": 90775,
      "section": "العلوم العربية",
      "collection": "wikisource-ar-part1",
-     "path": "m/majm-alayn-01597.txt"
+     "path": "m/majm-alayn-01597.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "معجم العين - الخليل بن أحمد الفراهيدي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -15308,11 +15351,12 @@
      "bytes": 1523004,
      "section": "العلوم العربية",
      "collection": "wikisource-ar-part1",
-     "path": "m/majm-alayn-alkhlyl-bn-ahmd-alfrahydy-01596.txt"
+     "path": "m/majm-alayn-alkhlyl-bn-ahmd-alfrahydy-01596.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "معجم الحضارة اليونانية القديمة - بيير ديفانبيه",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -15320,11 +15364,12 @@
      "bytes": 1378747,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/majm-alhdara-alywnanya-alqdyma-byyr-dyfanbyh-35459.txt"
+     "path": "m/majm-alhdara-alywnanya-alqdyma-byyr-dyfanbyh-35459.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "معجم المصطلحات المنطقية",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -15332,7 +15377,8 @@
      "bytes": 233256,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/majm-almstlhat-almntqya-35460.txt"
+     "path": "m/majm-almstlhat-almntqya-35460.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "معجم مقاليد العلوم",
@@ -15360,7 +15406,7 @@
     },
     {
      "title": "[Majmūʻah]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1711",
      "source": "",
      "quality": null,
@@ -15368,7 +15414,8 @@
      "bytes": 107502,
      "section": "العلوم العربية",
      "collection": "archive-ar-pd-part4",
-     "path": "m/majmu-ah-06363.txt"
+     "path": "m/majmu-ah-06363.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[Majmūʻah ʼi rasāʼil dar naḥv]",
@@ -15432,7 +15479,7 @@
     },
     {
      "title": "Majmūʻ mushtamil ʻalá jumlat rasāʼil fī ʻilm al-ṣarf al-Shāfiyah, wa-al-Marāḥ, wa-kitāb ʻIzzī wa-al-Maqṣūd,",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1894",
      "source": "https://archive.org/details/ldpd_14439762_000",
      "quality": 0.05,
@@ -15440,7 +15487,8 @@
      "bytes": 316923,
      "section": "العلوم العربية",
      "collection": "nahw",
-     "path": "m/majmu-mushtamil-ala-jumlat-rasa-il-fi-ilm-al-sarf-al-shafiya-22966.txt"
+     "path": "m/majmu-mushtamil-ala-jumlat-rasa-il-fi-ilm-al-sarf-al-shafiya-22966.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Marāḥ al arwāḥ fī al naḥw",
@@ -15504,7 +15552,7 @@
     },
     {
      "title": "مجلة الأدب الإسلامي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -15512,7 +15560,8 @@
      "bytes": 458102,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mjla-aladb-alislamy-40650.txt"
+     "path": "m/mjla-aladb-alislamy-40650.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "مجلسان الأول لأبي بكر الشيرازي والثاني لأبي بكر النيسابوري - مخطوط مجلسان الأول لأبي بكر الشيرازي والثاني",
@@ -15660,7 +15709,7 @@
     },
     {
      "title": "من أدب المسرح",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -15668,7 +15717,8 @@
      "bytes": 258030,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mn-adb-almsrh-35470.txt"
+     "path": "m/mn-adb-almsrh-35470.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "من فضائل العباس بن عبد المطلب - مخطوط من فضائل العباس بن عبد المطلب لأبي القاسم السمرقندي - مخطوط من فضائل",
@@ -15972,7 +16022,7 @@
     },
     {
      "title": "مواهب الفتاح شرح تلخيص المفتاح لليعقوبي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -15980,11 +16030,12 @@
      "bytes": 2037287,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mwahb-alftah-shrh-tlkhys-almftah-llyaqwby-35504.txt"
+     "path": "m/mwahb-alftah-shrh-tlkhys-almftah-llyaqwby-35504.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "موسوعة علوم اللغة العربية",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -15992,7 +16043,8 @@
      "bytes": 1339032,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mwswaa-alwm-allgha-alarbya-39391.txt"
+     "path": "m/mwswaa-alwm-allgha-alarbya-39391.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -16015,7 +16067,7 @@
     },
     {
      "title": "النحو العربي أحكلم ومعان - فاضل السامرائي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -16023,7 +16075,8 @@
      "bytes": 1037704,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "n/al-nhw-alarby-ahklm-wmaan-fadl-alsamray-36993.txt"
+     "path": "n/al-nhw-alarby-ahklm-wmaan-fadl-alsamray-36993.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Nisbah ilá al mawāḍiʻ wa al buldān. [النسبة الى المواضع والبلدان]",
@@ -16281,7 +16334,7 @@
     },
     {
      "title": "al-Qawl al-muntakhab fī ṣināʻat inshāʼ al-ʻArab",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1909",
      "source": "https://archive.org/details/alqawlalmuntakha00unse",
      "quality": 0.1,
@@ -16289,7 +16342,8 @@
      "bytes": 266019,
      "section": "العلوم العربية",
      "collection": "library-part4",
-     "path": "q/al-qawl-al-muntakhab-fi-sina-at-insha-al-arab-24857.txt"
+     "path": "q/al-qawl-al-muntakhab-fi-sina-at-insha-al-arab-24857.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرط على الكامل",
@@ -16425,7 +16479,7 @@
     },
     {
      "title": "قاموس لبنان",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -16433,7 +16487,8 @@
      "bytes": 29052,
      "section": "العلوم العربية",
      "collection": "wikisource-ar-part1",
-     "path": "q/qamws-lbnan-01591.txt"
+     "path": "q/qamws-lbnan-01591.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Qaṭr al-nadā wa-ball al-ṣadā",
@@ -16497,7 +16552,7 @@
     },
     {
      "title": "قصص وروايات من الأدب العالمي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -16505,7 +16560,8 @@
      "bytes": 618403,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "q/qss-wrwayat-mn-aladb-alaalmy-40613.txt"
+     "path": "q/qss-wrwayat-mn-aladb-alaalmy-40613.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "قصيدة عنوان الحكم لامام عبد الفتاح ابو غدة",
@@ -17339,7 +17395,7 @@
     },
     {
      "title": "صبح الأعشى في صناعة الانشاء",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -17347,7 +17403,8 @@
      "bytes": 1130627,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "s/sbh-alaasha-fy-snaaa-alansha-38221.txt"
+     "path": "s/sbh-alaasha-fy-snaaa-alansha-38221.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Selections from commentaries on Alfīyat Ibn Mālik",
@@ -17555,7 +17612,7 @@
     },
     {
      "title": "Sharh nihayay al-bahja",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1760",
      "source": "https://archive.org/details/sharhnihayayalba00",
      "quality": 0.03,
@@ -17563,7 +17620,8 @@
      "bytes": 539659,
      "section": "العلوم العربية",
      "collection": "nahw",
-     "path": "s/sharh-nihayay-al-bahja-22974.txt"
+     "path": "s/sharh-nihayay-al-bahja-22974.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Sharḥ Qaṭr al nadā wa ball al ṣadā",
@@ -17771,7 +17829,7 @@
     },
     {
      "title": "شرح المفصل",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -17779,11 +17837,12 @@
      "bytes": 1612886,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "s/shrh-almfsl-38357.txt"
+     "path": "s/shrh-almfsl-38357.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "شرح المفصل للزمخشري - ابن يعيش النحوي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -17791,7 +17850,8 @@
      "bytes": 1579772,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "s/shrh-almfsl-llzmkhshry-abn-yaysh-alnhwy-38339.txt"
+     "path": "s/shrh-almfsl-llzmkhshry-abn-yaysh-alnhwy-38339.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "شرح المكودي على الألفية في علمي النحو والصرف للإمام جمال الدين محمد بن عبد الله بن مالك الطائي الجياني",
@@ -18690,7 +18750,7 @@
     },
     {
      "title": "تحميل كتاب ما ينصرف وما لا ينصرف pdf",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -18698,7 +18758,8 @@
      "bytes": 317935,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/thmyl-ktab-ma-ynsrf-wma-la-ynsrf-pdf-35630.txt"
+     "path": "t/thmyl-ktab-ma-ynsrf-wma-la-ynsrf-pdf-35630.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Thorbecke Al Harîrî's Durrat Al Ġawwâṣ",
@@ -18846,7 +18907,7 @@
     },
     {
      "title": "تصحيح لسان العرب - القسم الأول",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -18854,7 +18915,8 @@
      "bytes": 104865,
      "section": "العلوم العربية",
      "collection": "wikisource-ar-part1",
-     "path": "t/tshyh-lsan-alarb-alqsm-alawl-01590.txt"
+     "path": "t/tshyh-lsan-alarb-alqsm-alawl-01590.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تسهيل الكافية",
@@ -18987,7 +19049,7 @@
     },
     {
      "title": "الوسيلة الأدبية للعلوم العربية حسن المرصفي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -18995,7 +19057,8 @@
      "bytes": 1347283,
      "section": "lugha",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "w/al-wsyla-aladbya-llalwm-alarbya-hsn-almrsfy-35611.txt"
+     "path": "w/al-wsyla-aladbya-llalwm-alarbya-hsn-almrsfy-35611.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "و شوعت تفكاسير [دعتزلت",
