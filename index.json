@@ -3,8 +3,8 @@
  "description": "مكتبة عربية: اللغة والعلوم العربية والمعاجم - نصوص UTF-8",
  "generated": "2026-12-07",
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدستابات. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
- "total_books": 1540,
- "total_bytes": 1247654748,
+ "total_books": 1576,
+ "total_bytes": 1280267393,
  "layout": "مستويين: مجلد لكل حرف لاتيني (a-z) فيه الكتب اللي اسم ملفها اللاتيني يبدأ بالحرف ده بعد شيل البادئة al-. الكتب اللي اسمها مش لاتيني تتجمع في مجلد _. اسم الملف: slug لاتيني من العنوان + رقم الكتاب الفريد (5 أرقام) يمنع أي تصادم. العنوان والمؤلف بالعربي كاملين في index.json.",
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 862,
@@ -12,8 +12,8 @@
  "sections": [
   {
    "name": "_",
-   "books": 662,
-   "bytes": 505695461,
+   "books": 670,
+   "bytes": 517728102,
    "files": [
     {
      "title": "000192_شرح_حسن_الكفراوى_على_متن_الاجرومية_فى_علم_النحو،_و_معه_فى",
@@ -194,6 +194,30 @@
      "section": "العلوم العربية",
      "collection": "library-part2",
      "path": "_/013507-alm-almaana-drasa-blaghya-wnqdya-lmsal-almaana-23187.txt"
+    },
+    {
+     "title": "02 معجم متن اللغة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1153122,
+     "bytes": 1896863,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-majm-mtn-allgha-36784.txt"
+    },
+    {
+     "title": "02 موسوعة علوم اللغة العربية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 826968,
+     "bytes": 1437720,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-mwswaa-alwm-allgha-alarbya-36796.txt"
     },
     {
      "title": "025465 - تهذيب اللغة",
@@ -640,6 +664,30 @@
      "path": "_/028714-aljz-alawl-althana-mn-hashya-alalama-alshykh-mhmd-aba-22727.txt"
     },
     {
+     "title": "03 معجم متن اللغة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1129616,
+     "bytes": 1864909,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/03-majm-mtn-allgha-38074.txt"
+    },
+    {
+     "title": "03 موسوعة علوم اللغة العربية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 754845,
+     "bytes": 1286800,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/03-mwswaa-alwm-allgha-alarbya-38087.txt"
+    },
+    {
      "title": "033472 - مطول على التلخيص",
      "author": "التفتازاني، مسعود بن عمر",
      "year": "1310",
@@ -650,6 +698,30 @@
      "section": "العلوم العربية",
      "collection": "library-part2",
      "path": "_/033472-mtwl-ala-altlkhys-23156.txt"
+    },
+    {
+     "title": "0348 001 002 004",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 55854,
+     "bytes": 95040,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/0348-001-002-004-38092.txt"
+    },
+    {
+     "title": "04 موسوعة علوم اللغة العربية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 994393,
+     "bytes": 1680491,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04-mwswaa-alwm-allgha-alarbya-39390.txt"
     },
     {
      "title": "044335 - المفصل فى النحو",
@@ -734,6 +806,18 @@
      "section": "العلوم العربية",
      "collection": "library-part4",
      "path": "_/046928-alsfr-alawl-alsaba-ashr-mn-ktab-almkhss-24528.txt"
+    },
+    {
+     "title": "05 موسوعة علوم اللغة العربية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1061362,
+     "bytes": 1788008,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/05-mwswaa-alwm-allgha-alarbya-40695.txt"
     },
     {
      "title": "050189_كتاب_التمرنة_فى_الاصول_النحوية_وهو_مختصر_فى_اهم_ابوا_ماخذها",
@@ -1022,6 +1106,18 @@
      "section": "العلوم العربية",
      "collection": "nahw",
      "path": "_/058466-shrh-sahb-alfdyla-alalama-alfadl-alshykh-mhmd-hrwn-q-22740.txt"
+    },
+    {
+     "title": "06 موسوعة علوم اللغة العربية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1158759,
+     "bytes": 1982810,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/06-mwswaa-alwm-allgha-alarbya-40696.txt"
     },
     {
      "title": "060050 - حرقاة العربية",
@@ -9160,8 +9256,8 @@
   },
   {
    "name": "d",
-   "books": 32,
-   "bytes": 33155741,
+   "books": 35,
+   "bytes": 33368992,
    "files": [
     {
      "title": "الدرر في إعراب أوائل السور الدرر في إعراب أوائل السور",
@@ -9332,6 +9428,30 @@
      "path": "d/dara-almaarf-almwsyqya-wqamws-almahd-encyclopedie-du-con-06585.txt"
     },
     {
+     "title": "ذكريات شارلوك هولمز 01 ذو الغرة الفضية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 34099,
+     "bytes": 59630,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dhkryat-sharlwk-hwlmz-01-dhw-alghra-alfdya-34346.txt"
+    },
+    {
+     "title": "ذكريات شارلوك هولمز 02 لغز الطرد البريدي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 44253,
+     "bytes": 77759,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dhkryat-sharlwk-hwlmz-02-lghz-altrd-albrydy-35556.txt"
+    },
+    {
      "title": "ذيل اقرب الموارد",
      "author": "الشرتونى، سعيد الخورى",
      "year": "1893",
@@ -9498,6 +9618,18 @@
      "section": "العلوم العربية",
      "collection": "archive-ar-pd-part4",
      "path": "d/drws-alblagha-ltlamdha-althanwya-06589.txt"
+    },
+    {
+     "title": "دروس اللغة العربية 03",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 45915,
+     "bytes": 75862,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/drws-allgha-alarbya-03-37036.txt"
     },
     {
      "title": "دروس الصرف والنحو",
@@ -11969,8 +12101,8 @@
   },
   {
    "name": "k",
-   "books": 196,
-   "bytes": 107090357,
+   "books": 204,
+   "bytes": 110572478,
    "files": [
     {
      "title": "[al Kāfiyah]",
@@ -13029,6 +13161,18 @@
      "path": "k/ktab-alklyat-06688.txt"
     },
     {
+     "title": "كتاب الكناش في علم النحو والصرف",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 635490,
+     "bytes": 1106969,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alknash-fy-alm-alnhw-walsrf-36763.txt"
+    },
+    {
      "title": "كتاب اللامات اللامات",
      "author": "ابن اسحاق الزجاجي (ت 337هـ)",
      "year": "",
@@ -13257,6 +13401,42 @@
      "path": "k/ktab-alnhw-alwadh-fa-qwaad-allgha-alarbya-llmdars-althanwya-06698.txt"
     },
     {
+     "title": "كتاب النحو الواضح في قواعد اللغة العربية 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 118379,
+     "bytes": 199152,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alnhw-alwadh-fy-qwaad-allgha-alarbya-01-35377.txt"
+    },
+    {
+     "title": "كتاب النحو الواضح في قواعد اللغة العربية 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 153888,
+     "bytes": 255260,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alnhw-alwadh-fy-qwaad-allgha-alarbya-02-38052.txt"
+    },
+    {
+     "title": "كتاب النحو الواضح في قواعد اللغة العربية 03",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 125713,
+     "bytes": 210426,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-alnhw-alwadh-fy-qwaad-allgha-alarbya-03-38053.txt"
+    },
+    {
      "title": "كتاب القاموس المحيط والقابوس الوسيط فى اللغة",
      "author": "الفيروزآبادي، محمد بن يعقوب",
      "year": "1901",
@@ -13483,6 +13663,42 @@
      "section": "العلوم العربية",
      "collection": "archive-ar-pd-part4",
      "path": "k/ktab-altraz-almalm-fa-alm-albyan-06674.txt"
+    },
+    {
+     "title": "كتاب الطراز المتضمن لأسرار البلاغة وعلوم حقائق الاعجاز 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 236892,
+     "bytes": 412974,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-altraz-almtdmn-lasrar-alblagha-walwm-hqaq-alaajaz-01-35376.txt"
+    },
+    {
+     "title": "كتاب الطراز المتضمن لأسرار البلاغة وعلوم حقائق الاعجاز 02",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 244413,
+     "bytes": 424737,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-altraz-almtdmn-lasrar-alblagha-walwm-hqaq-alaajaz-02-38050.txt"
+    },
+    {
+     "title": "كتاب الطراز المتضمن لأسرار البلاغة وعلوم حقائق الاعجاز 03",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 248007,
+     "bytes": 429951,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-altraz-almtdmn-lasrar-alblagha-walwm-hqaq-alaajaz-03-38051.txt"
     },
     {
      "title": "كتاب الطراز الموشى فى صناعة الانشا",
@@ -14323,6 +14539,18 @@
      "section": "العلوم العربية",
      "collection": "library-part4",
      "path": "k/ktab-tyb-alarf-fy-fn-alsrf-1888-24609.txt"
+    },
+    {
+     "title": "كورت فينوغوت #المسلخ رقم 05@@",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 254221,
+     "bytes": 442652,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/kwrt-fynwghwt-almslkh-rqm-05-39533.txt"
     }
    ]
   },
@@ -14479,9 +14707,45 @@
   },
   {
    "name": "m",
-   "books": 97,
-   "bytes": 91870789,
+   "books": 107,
+   "bytes": 101110811,
    "files": [
+    {
+     "title": "الماء في الفكر الاسلامي والأدب العربي محمد بن عبد العزيز بنعبد الله",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 488279,
+     "bytes": 852641,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-ma-fy-alfkr-alaslamy-waladb-alarby-mhmd-bn-abd-alazyz-bna-36978.txt"
+    },
+    {
+     "title": "المعجم",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 937408,
+     "bytes": 1545967,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-majm-34485.txt"
+    },
+    {
+     "title": "المعجم الكبير (عربي و اردو)",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 245688,
+     "bytes": 431473,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-majm-alkbyr-arby-w-ardw-35607.txt"
+    },
     {
      "title": "المعجم الموضوعي لنهج البلاغة",
      "author": "أويس كريم محمد",
@@ -14673,6 +14937,18 @@
      "section": "العلوم العربية",
      "collection": "nahw",
      "path": "m/al-mhmat-almfyda-fy-shrh-alfryda-al-muhimmat-al-mufidat-fi-s-22995.txt"
+    },
+    {
+     "title": "المحيط في اللغة - الصاحب بن عباد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 417164,
+     "bytes": 705487,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mhyt-fy-allgha-alsahb-bn-abad-38274.txt"
     },
     {
      "title": "al Miṣbāh fī al naḥw",
@@ -15035,6 +15311,30 @@
      "path": "m/majm-alayn-alkhlyl-bn-ahmd-alfrahydy-01596.txt"
     },
     {
+     "title": "معجم الحضارة اليونانية القديمة - بيير ديفانبيه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 774629,
+     "bytes": 1378747,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/majm-alhdara-alywnanya-alqdyma-byyr-dyfanbyh-35459.txt"
+    },
+    {
+     "title": "معجم المصطلحات المنطقية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 135891,
+     "bytes": 233256,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/majm-almstlhat-almntqya-35460.txt"
+    },
+    {
      "title": "معجم مقاليد العلوم",
      "author": "جلال الدين السيوطي (ت 911هـ)",
      "year": "",
@@ -15203,6 +15503,18 @@
      "path": "m/mftah-allgha-almsrya-alqdyma-wanwaa-khtwtha-wahm-asharat-wal-06784.txt"
     },
     {
+     "title": "مجلة الأدب الإسلامي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 262834,
+     "bytes": 458102,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-aladb-alislamy-40650.txt"
+    },
+    {
      "title": "مجلسان الأول لأبي بكر الشيرازي والثاني لأبي بكر النيسابوري - مخطوط مجلسان الأول لأبي بكر الشيرازي والثاني",
      "author": "أبو بكر محمد بن القاسم بن المظفر بن علي الشافعي (ت 538هـ)",
      "year": "",
@@ -15345,6 +15657,18 @@
      "section": "العلوم العربية",
      "collection": "openiti-rest-part5",
      "path": "m/mlkhs-mn-msnd-aby-ywsf-yaqwb-bn-shyba-bn-alslt-mn-msnd-amr-b-13484.txt"
+    },
+    {
+     "title": "من أدب المسرح",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 150090,
+     "bytes": 258030,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mn-adb-almsrh-35470.txt"
     },
     {
      "title": "من فضائل العباس بن عبد المطلب - مخطوط من فضائل العباس بن عبد المطلب لأبي القاسم السمرقندي - مخطوط من فضائل",
@@ -15645,13 +15969,37 @@
      "section": "العلوم العربية",
      "collection": "library-part4",
      "path": "m/mushkilt-al-lughah-alarabyah-24835.txt"
+    },
+    {
+     "title": "مواهب الفتاح شرح تلخيص المفتاح لليعقوبي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1158795,
+     "bytes": 2037287,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mwahb-alftah-shrh-tlkhys-almftah-llyaqwby-35504.txt"
+    },
+    {
+     "title": "موسوعة علوم اللغة العربية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 770549,
+     "bytes": 1339032,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mwswaa-alwm-allgha-alarbya-39391.txt"
     }
    ]
   },
   {
    "name": "n",
-   "books": 13,
-   "bytes": 4240605,
+   "books": 14,
+   "bytes": 5278309,
    "files": [
     {
      "title": "النفايس الارتضية فى شرح الرسالة العزيزية",
@@ -15664,6 +16012,18 @@
      "section": "العلوم العربية",
      "collection": "archive-ar-pd-part4",
      "path": "n/al-nfays-alartdya-fa-shrh-alrsala-alazyzya-06540.txt"
+    },
+    {
+     "title": "النحو العربي أحكلم ومعان - فاضل السامرائي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 593805,
+     "bytes": 1037704,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "n/al-nhw-alarby-ahklm-wmaan-fadl-alsamray-36993.txt"
     },
     {
      "title": "al Nisbah ilá al mawāḍiʻ wa al buldān. [النسبة الى المواضع والبلدان]",
@@ -15832,8 +16192,8 @@
   },
   {
    "name": "q",
-   "books": 26,
-   "bytes": 22473330,
+   "books": 27,
+   "bytes": 23091733,
    "files": [
     {
      "title": "al Qāmūs al Muḥīṭ",
@@ -16136,6 +16496,18 @@
      "path": "q/qra-alayn-lshrh-wrqat-imam-alhrmyn-qra-alayn-lshrh-wrqat-ima-13473.txt"
     },
     {
+     "title": "قصص وروايات من الأدب العالمي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 356457,
+     "bytes": 618403,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "q/qss-wrwayat-mn-aladb-alaalmy-40613.txt"
+    },
+    {
      "title": "قصيدة عنوان الحكم لامام عبد الفتاح ابو غدة",
      "author": "الامام محمد بن الحسين البستي",
      "year": "1427",
@@ -16362,8 +16734,8 @@
   },
   {
    "name": "s",
-   "books": 111,
-   "bytes": 90993733,
+   "books": 114,
+   "bytes": 95317018,
    "files": [
     {
      "title": "السفر الاول السابع عشر من كتاب المخصص",
@@ -16966,6 +17338,18 @@
      "path": "s/salat-aby-abd-allh-alhakm-alnysabwry-llimam-aby-alhsn-aldarq-13464.txt"
     },
     {
+     "title": "صبح الأعشى في صناعة الانشاء",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 675936,
+     "bytes": 1130627,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/sbh-alaasha-fy-snaaa-alansha-38221.txt"
+    },
+    {
      "title": "Selections from commentaries on Alfīyat Ibn Mālik",
      "author": "Ibn Mālik, Muḥammad ibn ʻAbd Allāh, -1274 ابن مالك، محمد بن عبد الله،",
      "year": "1550",
@@ -17386,6 +17770,30 @@
      "path": "s/shrh-alkafya-06375.txt"
     },
     {
+     "title": "شرح المفصل",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 916898,
+     "bytes": 1612886,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shrh-almfsl-38357.txt"
+    },
+    {
+     "title": "شرح المفصل للزمخشري - ابن يعيش النحوي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 902768,
+     "bytes": 1579772,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shrh-almfsl-llzmkhshry-abn-yaysh-alnhwy-38339.txt"
+    },
+    {
      "title": "شرح المكودي على الألفية في علمي النحو والصرف للإمام جمال الدين محمد بن عبد الله بن مالك الطائي الجياني",
      "author": "أبو زيد عبد الرحمن بن علي بن صالح المكودي (المتوفى 807 ه) (ت 807هـ)",
      "year": "",
@@ -17701,8 +18109,8 @@
   },
   {
    "name": "t",
-   "books": 62,
-   "bytes": 41835798,
+   "books": 63,
+   "bytes": 42153733,
    "files": [
     {
      "title": "Al-Tahdhīb fī uṣūl al-ta'rīb",
@@ -18281,6 +18689,18 @@
      "path": "t/thlath-ktb-fa-aladdad-06557.txt"
     },
     {
+     "title": "تحميل كتاب ما ينصرف وما لا ينصرف pdf",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 187384,
+     "bytes": 317935,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/thmyl-ktab-ma-ynsrf-wma-la-ynsrf-pdf-35630.txt"
+    },
+    {
      "title": "Thorbecke Al Harîrî's Durrat Al Ġawwâṣ",
      "author": "Heinrich Thorbecke; Al-Ḥarīrī",
      "year": "1871",
@@ -18526,8 +18946,8 @@
   },
   {
    "name": "w",
-   "books": 8,
-   "bytes": 3232029,
+   "books": 9,
+   "bytes": 4579312,
    "files": [
     {
      "title": "al Wāḍihah fī tajwīd al Fātiḥah",
@@ -18564,6 +18984,18 @@
      "section": "العلوم العربية",
      "collection": "openiti-rest-part4",
      "path": "w/al-wafya-nzm-alshafya-12689.txt"
+    },
+    {
+     "title": "الوسيلة الأدبية للعلوم العربية حسن المرصفي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 759287,
+     "bytes": 1347283,
+     "section": "lugha",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "w/al-wsyla-aladbya-llalwm-alarbya-hsn-almrsfy-35611.txt"
     },
     {
      "title": "و شوعت تفكاسير [دعتزلت",
